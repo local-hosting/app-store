@@ -1,0 +1,28 @@
+{
+  "name": "@local-hosting/app-store",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One-click local app store and MCP catalog for localhosting software",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "mcp": "node mcp-server.js",
+    "catalog:sync": "node scripts/sync-catalog.mjs",
+    "trust:audit": "node scripts/audit-trust.mjs",
+    "trust:scorecard": "node scripts/collect-scorecard.mjs",
+    "trust:discover": "node scripts/discover-scorecards.mjs",
+    "trust:osv-commits": "node scripts/check-osv-commits.mjs",
+    "trust:verify": "node scripts/verify-osv-commits.mjs",
+    "mac:build": "bash macos/build-app.sh",
+    "desktop:dev": "tauri dev",
+    "desktop:build": "tauri build",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0"
+  }
+}

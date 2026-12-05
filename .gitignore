@@ -1,0 +1,6 @@
+src-tauri/target/
+node_modules/
+macos/build/
+macos/.build/
+.app-store/
+*.log

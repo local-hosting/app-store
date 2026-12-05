@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local App Store</title>
+    <meta name="theme-color" content="#1677ff" />
+    <meta name="description" content="Discover and install local-first apps on your own computer." />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Local App Store home">
+          <span class="brand-mark">L</span>
+          <span>App Store</span>
+        </a>
+        <nav id="category-nav" aria-label="Categories"></nav>
+        <div class="sidebar-footer">
+          <span class="status-dot"></span>
+          <span id="system-status">Checking Podman…</span>
+          <button id="runtime-help" class="runtime-help" type="button">Set up</button>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z"/></svg>
+            <input id="search" type="search" placeholder="Search apps" autocomplete="off" />
+          </label>
+          <button id="runtime-help-top" class="runtime-help-top" type="button">Podman setup</button>
+          <button class="profile" aria-label="Profile">W</button>
+        </header>
+
+        <div class="content">
+          <section class="hero">
+            <div>
+              <p class="eyebrow">LOCAL COLLECTION</p>
+              <h1 id="section-title">Discover</h1>
+            </div>
+            <p id="section-count" class="count"></p>
+          </section>
+
+          <section id="featured" class="featured" aria-label="Featured app"></section>
+          <p id="catalog-error" role="alert"></p>
+          <section>
+            <div class="section-heading">
+              <h2 id="grid-title">All Apps</h2>
+              <span id="result-count"></span>
+            </div>
+            <div id="app-grid" class="app-grid"></div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <dialog id="install-dialog">
+      <form method="dialog">
+        <button class="dialog-close" value="cancel" aria-label="Close">×</button>
+        <div id="dialog-icon" class="app-icon"></div>
+        <p id="dialog-status" class="eyebrow">APP DETAILS</p>
+        <h2 id="dialog-name"></h2>
+        <p id="dialog-description"></p>
+        <div class="install-details">
+          <div><span>Runtime</span><strong>Podman</strong></div>
+          <div><span>Install method</span><strong id="dialog-port"></strong></div>
+        </div>
+        <section id="trust-details" aria-label="Trust signals"></section>
+        <a id="source-link" target="_blank" rel="noopener noreferrer">Open candidate source repository</a>
+        <button id="install-button" class="primary" type="button">Install locally</button>
+        <p id="install-message" role="status"></p>
+      </form>
+    </dialog>
+
+    <dialog id="runtime-dialog">
+      <form method="dialog">
+        <button class="dialog-close" value="cancel" aria-label="Close">×</button>
+        <p class="eyebrow">LOCAL CONTAINER RUNTIME</p>
+        <h2 id="runtime-title">Install Podman</h2>
+        <p id="runtime-platform"></p>
+        <div class="runtime-tabs" role="tablist" aria-label="Podman install method">
+          <button id="desktop-tab" class="runtime-tab active" type="button" role="tab" aria-selected="true" aria-controls="desktop-panel">Desktop</button>
+          <button id="cli-tab" class="runtime-tab" type="button" role="tab" aria-selected="false" aria-controls="cli-panel">CLI</button>
+        </div>
+        <section id="desktop-panel" class="runtime-panel" role="tabpanel" aria-labelledby="desktop-tab">
+          <a id="runtime-desktop-link" class="desktop-installer" target="_blank" rel="noopener noreferrer">
+            <span id="runtime-desktop-label">Download Podman Desktop</span>
+            <span aria-hidden="true">Download ↓</span>
+          </a>
+          <p id="runtime-desktop-note"></p>
+        </section>
+        <section id="cli-panel" class="runtime-panel" role="tabpanel" aria-labelledby="cli-tab" hidden>
+          <label class="command-label" for="runtime-package-command">Install</label>
+          <div class="command-row">
+            <code id="runtime-package-command"></code>
+            <button id="copy-package-command" type="button">Copy</button>
+          </div>
+          <label class="command-label" for="runtime-init-command">Initialize</label>
+          <div class="command-row">
+            <code id="runtime-init-command"></code>
+            <button id="copy-init-command" type="button">Copy</button>
+          </div>
+          <p id="runtime-cli-note"></p>
+        </section>
+      </form>
+    </dialog>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

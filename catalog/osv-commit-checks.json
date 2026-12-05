@@ -1,0 +1,553 @@
+{
+  "vaultwarden": {
+    "repository": "https://github.com/dani-garcia/vaultwarden",
+    "commit": "827181aece77a41115e86d92e14f53195d2720e1",
+    "checkedAt": "2026-12-05T18:28:06.774Z",
+    "findings": []
+  },
+  "notesnook": {
+    "repository": "https://github.com/streetwriters/notesnook",
+    "commit": "022f5f9827643b55d5f906997f07da217a420e32",
+    "checkedAt": "2026-12-05T18:28:06.783Z",
+    "findings": []
+  },
+  "cap": {
+    "repository": "https://github.com/CapSoftware/Cap",
+    "commit": "cf752d96c71cb8dae131637ca8c6d36e5fb3c25a",
+    "checkedAt": "2026-12-05T18:28:06.793Z",
+    "findings": []
+  },
+  "appflowy": {
+    "repository": "https://github.com/AppFlowy-IO/AppFlowy",
+    "commit": "8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93",
+    "checkedAt": "2026-12-05T18:28:06.798Z",
+    "findings": []
+  },
+  "scira": {
+    "repository": "https://github.com/zaidmukaddam/scira",
+    "commit": "e1692f5bdec7ec3f6482a24e0c6cf9b483d810f9",
+    "checkedAt": "2026-12-05T18:28:07.186Z",
+    "findings": []
+  },
+  "karakeep": {
+    "repository": "https://github.com/karakeep-app/karakeep",
+    "commit": "b231f6bce65764b805040146670e075f1a602f73",
+    "checkedAt": "2026-12-05T18:28:07.297Z",
+    "findings": []
+  },
+  "bluesky": {
+    "repository": "https://github.com/bluesky-social/social-app",
+    "commit": "2d795887199711e0497721a37940d51ea6976952",
+    "checkedAt": "2026-12-05T18:28:07.344Z",
+    "findings": []
+  },
+  "rocketchat": {
+    "repository": "https://github.com/RocketChat/Rocket.Chat",
+    "commit": "704b6bbb90ede761db95da99cb2fd56a918dc24d",
+    "checkedAt": "2026-12-05T18:28:07.368Z",
+    "findings": []
+  },
+  "automa": {
+    "repository": "https://github.com/AutomaApp/automa",
+    "commit": "a4cbe34a60c92873c48c2470ca8ab1d96c22c7a0",
+    "checkedAt": "2026-12-05T18:28:07.772Z",
+    "findings": []
+  },
+  "discourse": {
+    "repository": "https://github.com/discourse/discourse",
+    "commit": "b69b9c02e63f78d44c1598919081d0e6406abf4f",
+    "checkedAt": "2026-12-05T18:28:07.774Z",
+    "findings": []
+  },
+  "n8n": {
+    "repository": "https://github.com/n8n-io/n8n",
+    "commit": "51b3b102b0b00638ad73c1b46c15c649f0475489",
+    "checkedAt": "2026-12-05T18:28:07.922Z",
+    "findings": []
+  },
+  "posthog": {
+    "repository": "https://github.com/PostHog/posthog",
+    "commit": "0acfad7f05d3787e489a76ef835ff07b494ff4b0",
+    "checkedAt": "2026-12-05T18:28:08.257Z",
+    "findings": []
+  },
+  "obs-studio": {
+    "repository": "https://github.com/obsproject/obs-studio",
+    "commit": "d6101e1a8a38447f10eddc434c30f347ea827452",
+    "checkedAt": "2026-12-05T18:28:08.336Z",
+    "findings": []
+  },
+  "supabase": {
+    "repository": "https://github.com/supabase/supabase",
+    "commit": "9140cc71a49e5d90fd83ce740655bb5c661ec2ff",
+    "checkedAt": "2026-12-05T18:28:08.398Z",
+    "findings": []
+  },
+  "appwrite": {
+    "repository": "https://github.com/appwrite/appwrite",
+    "commit": "2710a58bea1913f151b51089d16431e7ff0ed292",
+    "checkedAt": "2026-12-05T18:28:08.487Z",
+    "findings": []
+  },
+  "maybe": {
+    "repository": "https://github.com/maybe-finance/maybe",
+    "commit": "77b5469832758d1cbee1a940f3012a1ae1c74cd3",
+    "checkedAt": "2026-12-05T18:28:08.645Z",
+    "findings": []
+  },
+  "firecrawl": {
+    "repository": "https://github.com/firecrawl/firecrawl",
+    "commit": "60e708c9588cdd027f24cd1b6de29abc0c6c3cb0",
+    "checkedAt": "2026-12-05T18:28:08.879Z",
+    "findings": []
+  },
+  "postiz": {
+    "repository": "https://github.com/gitroomhq/postiz-app",
+    "commit": "b4b7d80fe2d9bcb72fc6465af070c084d038ec96",
+    "checkedAt": "2026-12-05T18:28:08.919Z",
+    "findings": []
+  },
+  "zen-browser": {
+    "repository": "https://github.com/zen-browser/desktop",
+    "commit": "2a7b86c1a7c23c5f82e75cf98be0fd88c97a0eda",
+    "checkedAt": "2026-12-05T18:28:08.939Z",
+    "findings": []
+  },
+  "midori-browser": {
+    "repository": "https://github.com/goastian/midori-desktop",
+    "commit": "a591872011075a1e5003b4abca83ad80af608a6f",
+    "checkedAt": "2026-12-05T18:28:09.303Z",
+    "findings": []
+  },
+  "brave": {
+    "repository": "https://github.com/brave/brave-core",
+    "commit": "4cac6f1e7e2905261e2856fa476be886e2aae7d1",
+    "checkedAt": "2026-12-05T18:28:09.306Z",
+    "findings": []
+  },
+  "tor-browser": {
+    "repository": "https://github.com/boklm/tor-browser-build",
+    "commit": "a932582785a13628e1b4bcb67d7573c79fac6939",
+    "checkedAt": "2026-12-05T18:28:09.312Z",
+    "findings": []
+  },
+  "influxdb": {
+    "repository": "https://github.com/influxdata/influxdb",
+    "commit": "185688a5a813016c0d26ec10abbad2ca770670ed",
+    "checkedAt": "2026-12-05T18:28:09.463Z",
+    "findings": []
+  },
+  "littlelink": {
+    "repository": "https://github.com/sethcottle/littlelink",
+    "commit": "3c9162c9f8324d5e002259ed8b4b3cc377b08486",
+    "checkedAt": "2026-12-05T18:28:09.662Z",
+    "findings": []
+  },
+  "piwigo": {
+    "repository": "https://github.com/Piwigo/Piwigo",
+    "commit": "f465a30606936cc67110e4f86f9a24bb34791654",
+    "checkedAt": "2026-12-05T18:28:09.704Z",
+    "findings": []
+  },
+  "peertube": {
+    "repository": "https://github.com/Chocobozzz/PeerTube",
+    "commit": "8e1fd15283084ea0ae04028c0a7103a2d0ae8aa3",
+    "checkedAt": "2026-12-05T18:28:09.831Z",
+    "findings": []
+  },
+  "espocrm": {
+    "repository": "https://github.com/espocrm/espocrm",
+    "commit": "71085fcfac9fe47feba5e2f021ce7421572683c6",
+    "checkedAt": "2026-12-05T18:28:09.913Z",
+    "findings": []
+  },
+  "jellyfin": {
+    "repository": "https://github.com/jellyfin/jellyfin",
+    "commit": "9514e36f7eb67aa0b357d1da3d802ea2808f985a",
+    "checkedAt": "2026-12-05T18:28:10.186Z",
+    "findings": []
+  },
+  "pixelfed": {
+    "repository": "https://github.com/pixelfed/pixelfed",
+    "commit": "665d9f9cc4fc63c842f7c89aa938befe212581ee",
+    "checkedAt": "2026-12-05T18:28:10.189Z",
+    "findings": []
+  },
+  "flipt": {
+    "repository": "https://github.com/flipt-io/flipt",
+    "commit": "28b2b5a8e94eeda7d554ad05f21f6567b24ed1f9",
+    "checkedAt": "2026-12-05T18:28:10.345Z",
+    "findings": []
+  },
+  "azimutt": {
+    "repository": "https://github.com/azimuttapp/azimutt",
+    "commit": "3f79c2971a8a3be62ccf6003eb17a7ded7640897",
+    "checkedAt": "2026-12-05T18:28:10.383Z",
+    "findings": []
+  },
+  "capgo": {
+    "repository": "https://github.com/Cap-go/capacitor-updater",
+    "commit": "f72b8b2b2ab6e62228231f0743354b6cd243a4e6",
+    "checkedAt": "2026-12-05T18:28:10.604Z",
+    "findings": []
+  },
+  "trieve": {
+    "repository": "https://github.com/devflowinc/trieve",
+    "commit": "a99b21e23f21025757b44efb594676c4a7b7495f",
+    "checkedAt": "2026-12-05T18:28:10.710Z",
+    "findings": []
+  },
+  "horilla": {
+    "repository": "https://github.com/horilla/horilla-hr",
+    "commit": "6c15617b8297b7a6775daa6c29aefcc48b1eb29f",
+    "checkedAt": "2026-12-05T18:28:10.770Z",
+    "findings": []
+  },
+  "opencloud": {
+    "repository": "https://github.com/opencloud-eu/opencloud",
+    "commit": "3624f2d41a7802aa2706681e069a2c8a5324dcfa",
+    "checkedAt": "2026-12-05T18:28:10.891Z",
+    "findings": []
+  },
+  "typemill": {
+    "repository": "https://github.com/typemill/typemill",
+    "commit": "33f0eed0c4d38f3d1a194fa5c0da7ed18192f72a",
+    "checkedAt": "2026-12-05T18:28:11.046Z",
+    "findings": []
+  },
+  "grit": {
+    "repository": "https://github.com/biomejs/gritql",
+    "commit": "b9e923aa431ca884009a39a3b994d36eb25a6502",
+    "checkedAt": "2026-12-05T18:28:11.099Z",
+    "findings": []
+  },
+  "languine": {
+    "repository": "https://github.com/languine-ai/languine",
+    "commit": "0f357b4308bd28104952b990b8e938c3f6643957",
+    "checkedAt": "2026-12-05T18:28:11.265Z",
+    "findings": []
+  },
+  "1panel": {
+    "repository": "https://github.com/1Panel-dev/1Panel",
+    "commit": "34fab0a0ab461c385bd2fac3b46a08e7bd13b07b",
+    "checkedAt": "2026-12-05T18:28:11.276Z",
+    "findings": []
+  },
+  "better-auth": {
+    "repository": "https://github.com/better-auth/better-auth",
+    "commit": "e87420a8f01b80044bbb69c6e88bd530bc396c58",
+    "checkedAt": "2026-12-05T18:28:11.546Z",
+    "findings": []
+  },
+  "cloudquery": {
+    "repository": "https://github.com/cloudquery/cloudquery",
+    "commit": "933e32c0ad607d080a40f4771ba596021b0d07e7",
+    "checkedAt": "2026-12-05T18:28:11.660Z",
+    "findings": []
+  },
+  "langfuse": {
+    "repository": "https://github.com/langfuse/langfuse",
+    "commit": "3f5a1bec99be5aadb5b46d95e91bd380faf77052",
+    "checkedAt": "2026-12-05T18:28:11.758Z",
+    "findings": []
+  },
+  "aitable": {
+    "repository": "https://github.com/apitable/apitable",
+    "commit": "c9255a752a85913e2e6b362ff6c306b0fc3585df",
+    "checkedAt": "2026-12-05T18:28:11.929Z",
+    "findings": [
+      "CVE-2026-111344",
+      "CVE-2026-142266",
+      "CVE-2026-142270"
+    ]
+  },
+  "gatus": {
+    "repository": "https://github.com/TwiN/gatus",
+    "commit": "b701b88ba6736584d78221e7e851daf1a1db78b0",
+    "checkedAt": "2026-12-05T18:28:12.089Z",
+    "findings": []
+  },
+  "gumroad": {
+    "repository": "https://github.com/antiwork/gumroad",
+    "commit": "e951f66029f3dcf23c693ed188ca5dd508de0785",
+    "checkedAt": "2026-12-05T18:28:12.116Z",
+    "findings": []
+  },
+  "turso": {
+    "repository": "https://github.com/tursodatabase/turso",
+    "commit": "cefc142df65f59f48ce58c97dc7f661d32855a75",
+    "checkedAt": "2026-12-05T18:28:12.284Z",
+    "findings": []
+  },
+  "anythingllm": {
+    "repository": "https://github.com/Mintplex-Labs/anything-llm",
+    "commit": "b01447009150507ae0cfd1304e3492fcaf2a92d8",
+    "checkedAt": "2026-12-05T18:28:12.433Z",
+    "findings": []
+  },
+  "soketi": {
+    "repository": "https://github.com/soketi/soketi",
+    "commit": "5d188786beaf683aca2115a6247dcdc15c29ac77",
+    "checkedAt": "2026-12-05T18:28:12.552Z",
+    "findings": []
+  },
+  "ferretdb": {
+    "repository": "https://github.com/FerretDB/FerretDB",
+    "commit": "799235dab9e350655e72e65a0b24d849f7d68143",
+    "checkedAt": "2026-12-05T18:28:12.623Z",
+    "findings": []
+  },
+  "supermemory": {
+    "repository": "https://github.com/supermemoryai/supermemory",
+    "commit": "6f73c2dbf3de328e99b1c5378ecfdefc6e0d6060",
+    "checkedAt": "2026-12-05T18:28:12.681Z",
+    "findings": []
+  },
+  "workadventure": {
+    "repository": "https://github.com/workadventure/workadventure",
+    "commit": "8bac92e26b6da249e4a2757e283941e5c6540f0b",
+    "checkedAt": "2026-12-05T18:28:13.007Z",
+    "findings": []
+  },
+  "helicone": {
+    "repository": "https://github.com/helicone/helicone",
+    "commit": "9254d10e5f11af76912f050e6198f274abc2f005",
+    "checkedAt": "2026-12-05T18:28:13.043Z",
+    "findings": []
+  },
+  "storj": {
+    "repository": "https://github.com/storj/storj",
+    "commit": "18c15fab77bee6d359cea6d87a8f24b49178e28f",
+    "checkedAt": "2026-12-05T18:28:13.099Z",
+    "findings": []
+  },
+  "leantime": {
+    "repository": "https://github.com/leantime/leantime",
+    "commit": "fc0b9a93d7abe76cee4c9c848c50cad6ddac0833",
+    "checkedAt": "2026-12-05T18:28:13.203Z",
+    "findings": []
+  },
+  "digger": {
+    "repository": "https://github.com/diggerhq/digger",
+    "commit": "b77c1832da78937be8910d73e32a4256097bda54",
+    "checkedAt": "2026-12-05T18:28:13.507Z",
+    "findings": []
+  },
+  "kanri": {
+    "repository": "https://github.com/kanriapp/kanri",
+    "commit": "48f19e3a593f7c4e118bcfb76346193ca16297b2",
+    "checkedAt": "2026-12-05T18:28:13.549Z",
+    "findings": []
+  },
+  "immich": {
+    "repository": "https://github.com/immich-app/immich",
+    "commit": "a703878dd77033f004c065951ab13622e35190bf",
+    "checkedAt": "2026-12-05T18:28:13.599Z",
+    "findings": []
+  },
+  "wealthfolio": {
+    "repository": "https://github.com/wealthfolio/wealthfolio",
+    "commit": "63bc796fe6a1b87379e1bca80ded6feff9faa3b3",
+    "checkedAt": "2026-12-05T18:28:13.665Z",
+    "findings": []
+  },
+  "frappe-books": {
+    "repository": "https://github.com/frappe/frappe-books",
+    "commit": "c7d33649ce1e508639b656abf6716f73a84134bc",
+    "checkedAt": "2026-12-05T18:28:13.858Z",
+    "findings": []
+  },
+  "cerbos": {
+    "repository": "https://github.com/cerbos/cerbos",
+    "commit": "7c51a00aa97ced5552c62e327f4e6503f3e2db91",
+    "checkedAt": "2026-12-05T18:28:14.008Z",
+    "findings": []
+  },
+  "copilotkit": {
+    "repository": "https://github.com/CopilotKit/CopilotKit",
+    "commit": "bd8b22b29fddae1132198838da577115eac9cfbc",
+    "checkedAt": "2026-12-05T18:28:14.130Z",
+    "findings": []
+  },
+  "yaak": {
+    "repository": "https://github.com/mountain-loop/yaak",
+    "commit": "1e8ecfd1a2f85e1c8a08bf8271bc5633498b50ef",
+    "checkedAt": "2026-12-05T18:28:14.258Z",
+    "findings": []
+  },
+  "kutt": {
+    "repository": "https://github.com/thedevs-network/kutt",
+    "commit": "029da42b2459693681886665589fd9512d6b473c",
+    "checkedAt": "2026-12-05T18:28:14.479Z",
+    "findings": []
+  },
+  "swetrix": {
+    "repository": "https://github.com/Swetrix/swetrix",
+    "commit": "954177684e1c7e4b1dd96fc312762aec90a45071",
+    "checkedAt": "2026-12-05T18:28:14.592Z",
+    "findings": []
+  },
+  "prisme-analytics": {
+    "repository": "https://github.com/prismelabs/analytics",
+    "commit": "9eea7c5a9e391ca88f5e27f630534a4162901820",
+    "checkedAt": "2026-12-05T18:28:14.710Z",
+    "findings": []
+  },
+  "siyuan": {
+    "repository": "https://github.com/siyuan-note/siyuan",
+    "commit": "c901a60323f3ad22867145f16ace0cface627b5a",
+    "checkedAt": "2026-12-05T18:28:14.713Z",
+    "findings": [
+      "CVE-2026-144203",
+      "CVE-2026-144211",
+      "CVE-2026-145556",
+      "CVE-2026-145565",
+      "CVE-2026-145566",
+      "CVE-2026-145567"
+    ]
+  },
+  "onlook": {
+    "repository": "https://github.com/onlook-dev/onlook",
+    "commit": "dd470738a1d3a106581a9ef388932249f1256999",
+    "checkedAt": "2026-12-05T18:28:14.914Z",
+    "findings": []
+  },
+  "drupal": {
+    "repository": "https://github.com/drupal/drupal",
+    "commit": "fae2585824e6a51aaf33f4a4b8c32fb0b0cc3304",
+    "checkedAt": "2026-12-05T18:28:15.119Z",
+    "findings": []
+  },
+  "webstudio": {
+    "repository": "https://github.com/webstudio-is/webstudio",
+    "commit": "7ebbf7f820dbd4b3293929a185792ce0c30d9a96",
+    "checkedAt": "2026-12-05T18:28:15.123Z",
+    "findings": []
+  },
+  "craft-cms": {
+    "repository": "https://github.com/craftcms/cms",
+    "commit": "c12ae60275f707d02fdbd6cdfb3966d2e11eb9c0",
+    "checkedAt": "2026-12-05T18:28:15.187Z",
+    "findings": []
+  },
+  "silex": {
+    "repository": "https://github.com/silexlabs/Silex",
+    "commit": "0ca998fe8a6f08b3c0919593f0c199c99b5e58c5",
+    "checkedAt": "2026-12-05T18:28:15.320Z",
+    "findings": []
+  },
+  "fullmoon": {
+    "repository": "https://github.com/mainframecomputer/fullmoon-ios",
+    "commit": "cbc3c8206921afaa7fc4fe3dcdf790a18843226f",
+    "checkedAt": "2026-12-05T18:28:15.570Z",
+    "findings": []
+  },
+  "khoj": {
+    "repository": "https://github.com/khoj-ai/khoj",
+    "commit": "ae229ca894c0b80ad84664afcfdde523b5e87057",
+    "checkedAt": "2026-12-05T18:28:15.573Z",
+    "findings": []
+  },
+  "letta": {
+    "repository": "https://github.com/letta-ai/letta-code",
+    "commit": "9ebec96fc0d1a7be339dc6976c39ebe1a18b2010",
+    "checkedAt": "2026-12-05T18:28:15.648Z",
+    "findings": []
+  },
+  "codeedit": {
+    "repository": "https://github.com/CodeEditApp/CodeEdit",
+    "commit": "fa2aebd86373211c78626074b53ab75010767575",
+    "checkedAt": "2026-12-05T18:28:15.804Z",
+    "findings": []
+  },
+  "sharex": {
+    "repository": "https://github.com/ShareX/ShareX",
+    "commit": "9a806cad31da045b8d474f406a2ddc20280a86df",
+    "checkedAt": "2026-12-05T18:28:15.967Z",
+    "findings": []
+  },
+  "leon": {
+    "repository": "https://github.com/leon-ai/leon",
+    "commit": "090420882bb0b365bdad776d064c52ca6c3bb03c",
+    "checkedAt": "2026-12-05T18:28:16.103Z",
+    "findings": []
+  },
+  "open-webui": {
+    "repository": "https://github.com/open-webui/open-webui",
+    "commit": "926f826eaef6179c092a936eede6c7363e425975",
+    "checkedAt": "2026-12-05T18:28:16.115Z",
+    "findings": []
+  },
+  "kap": {
+    "repository": "https://github.com/wulkano/kap",
+    "commit": "c42692fa63ac71ed192e01684beb78a1b864aa88",
+    "checkedAt": "2026-12-05T18:28:16.223Z",
+    "findings": []
+  },
+  "authentik": {
+    "repository": "https://github.com/goauthentik/authentik",
+    "commit": "a00bfafe700f753728193b11d228f20df9d3a0ca",
+    "checkedAt": "2026-12-05T18:28:16.478Z",
+    "findings": []
+  },
+  "zitadel": {
+    "repository": "https://github.com/zitadel/zitadel",
+    "commit": "a97bb4d267ce135adfbaf5b0a0df3ede4ebc363a",
+    "checkedAt": "2026-12-05T18:28:16.649Z",
+    "findings": []
+  },
+  "mautic": {
+    "repository": "https://github.com/mautic/mautic",
+    "commit": "75ff0d78da3ba8ff98a8c76c6efe01dd57807783",
+    "checkedAt": "2026-12-05T18:28:16.708Z",
+    "findings": []
+  },
+  "logto": {
+    "repository": "https://github.com/logto-io/logto",
+    "commit": "85d15c2b413e85a237dd08b30c81094e215d5d38",
+    "checkedAt": "2026-12-05T18:28:16.751Z",
+    "findings": []
+  },
+  "affine": {
+    "repository": "https://github.com/toeverything/AFFiNE",
+    "commit": "b62c8ba09341c72ee2a7f519d5ea8576de85e34a",
+    "checkedAt": "2026-12-05T18:28:17.004Z",
+    "findings": []
+  },
+  "wekan": {
+    "repository": "https://github.com/wekan/wekan",
+    "commit": "9cf3465b4ee0ffe772d89974f1a375413640e866",
+    "checkedAt": "2026-12-05T18:28:17.265Z",
+    "findings": []
+  },
+  "medusa": {
+    "repository": "https://github.com/medusajs/medusa",
+    "commit": "8f182e9af10a78ab1ed2ec9b3694ab51c981da9d",
+    "checkedAt": "2026-12-05T18:28:17.267Z",
+    "findings": []
+  },
+  "openproject": {
+    "repository": "https://github.com/opf/openproject",
+    "commit": "f3453f4de962af265abbfcbefbc816c25d421825",
+    "checkedAt": "2026-12-05T18:28:17.339Z",
+    "findings": []
+  },
+  "wordpress": {
+    "repository": "https://github.com/WordPress/WordPress",
+    "commit": "b7f12470341f52a5b1b27986842ba850886f8e2d",
+    "checkedAt": "2026-12-05T18:28:17.395Z",
+    "findings": []
+  },
+  "suitecrm": {
+    "repository": "https://github.com/SuiteCRM/SuiteCRM",
+    "commit": "d3c0bc80dea550721e598833b9f4498d926e22ed",
+    "checkedAt": "2026-12-05T18:28:17.786Z",
+    "findings": []
+  },
+  "owncloud": {
+    "repository": "https://github.com/owncloud/core",
+    "commit": "b6eee2c70b1e79a88fd01b0d3e507a7a2bf33ea7",
+    "checkedAt": "2026-12-05T18:28:17.846Z",
+    "findings": []
+  }
+}

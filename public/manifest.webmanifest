@@ -1,0 +1,17 @@
+{
+  "name": "Local App Store",
+  "short_name": "App Store",
+  "description": "Offline-first discovery for local self-hosted apps.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1677ff",
+  "icons": [
+    {
+      "src": "/icons/local-hosting.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

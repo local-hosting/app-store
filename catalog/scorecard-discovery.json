@@ -1,0 +1,1027 @@
+{
+  "anytype": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/anytype",
+    "candidates": [
+      "https://github.com/anyproto/anytype-ts",
+      "https://github.com/anyproto/anytype-ts.git"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:48.573Z"
+  },
+  "homebox": {
+    "status": "error",
+    "error": "Directory request failed: HTTP 404",
+    "fetchedAt": "2026-12-05T18:22:48.594Z"
+  },
+  "appflowy": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/appflowy",
+    "candidates": [
+      "https://github.com/AppFlowy-IO/AppFlowy"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:48.648Z"
+  },
+  "vaultwarden": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/vaultwarden",
+    "candidates": [
+      "https://github.com/dani-garcia/vaultwarden"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:48.682Z"
+  },
+  "zed": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/zed",
+    "candidates": [
+      "https://github.com/features/codespaces",
+      "https://github.com/zed-industries/zed"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:48.803Z"
+  },
+  "cap": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/cap",
+    "candidates": [
+      "https://github.com/CapSoftware/Cap"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:48.923Z"
+  },
+  "notesnook": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/notesnook",
+    "candidates": [
+      "https://github.com/streetwriters/notesnook"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:48.934Z"
+  },
+  "scira": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/scira",
+    "candidates": [
+      "https://github.com/zaidmukaddam/scira"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:49.062Z"
+  },
+  "rocketchat": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/rocketchat",
+    "candidates": [
+      "https://github.com/RocketChat/Rocket.Chat"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/RocketChat/Rocket.Chat",
+      "commit": "f049c5878300643f1c7710f7b3450846ad4c9806",
+      "date": "2026-11-30",
+      "score": 8.5
+    },
+    "fetchedAt": "2026-12-05T18:22:49.094Z"
+  },
+  "excalidraw": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/excalidraw",
+    "candidates": [
+      "https://github.com/excalidraw/excalidraw",
+      "https://github.com/excalidraw/excalidraw-room.git"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:49.156Z"
+  },
+  "bluesky": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/bluesky",
+    "candidates": [
+      "https://github.com/bluesky-social/social-app"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:49.376Z"
+  },
+  "karakeep": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/karakeep",
+    "candidates": [
+      "https://github.com/karakeep-app/karakeep"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:49.376Z"
+  },
+  "void": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/void",
+    "candidates": [
+      "https://github.com/features/copilot",
+      "https://github.com/voideditor/void"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:49.377Z"
+  },
+  "discourse": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/discourse",
+    "candidates": [
+      "https://github.com/discourse/discourse"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/discourse/discourse",
+      "commit": "690a9864c1225b8ec64db1779725da165ead202b",
+      "date": "2026-11-30",
+      "score": 4.2
+    },
+    "fetchedAt": "2026-12-05T18:22:49.510Z"
+  },
+  "automa": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/automa",
+    "candidates": [
+      "https://github.com/AutomaApp/automa"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:49.732Z"
+  },
+  "n8n": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/n8n",
+    "candidates": [
+      "https://github.com/n8n-io/n8n"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/n8n-io/n8n",
+      "commit": "170aacd52cdd7a09b18c8ec2920556c7b01e11e8",
+      "date": "2026-11-30",
+      "score": 7
+    },
+    "fetchedAt": "2026-12-05T18:22:49.848Z"
+  },
+  "posthog": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/posthog",
+    "candidates": [
+      "https://github.com/PostHog/posthog"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/PostHog/posthog",
+      "commit": "3eb0a35338dd06cbff486294090e1381c4266788",
+      "date": "2026-11-30",
+      "score": 3.9
+    },
+    "fetchedAt": "2026-12-05T18:22:49.883Z"
+  },
+  "supabase": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/supabase",
+    "candidates": [
+      "https://github.com/supabase/supabase"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/supabase/supabase",
+      "commit": "15fcb7dc49fc2b08ecb284bef1569805297a97d3",
+      "date": "2026-11-23",
+      "score": 7.1
+    },
+    "fetchedAt": "2026-12-05T18:22:49.887Z"
+  },
+  "hoppscotch": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/hoppscotch",
+    "candidates": [
+      "https://github.com/hoppscotch/hoppscotch",
+      "https://github.com/hoppscotch/hoppscotch.git"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:49.961Z"
+  },
+  "obs-studio": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/obs-studio",
+    "candidates": [
+      "https://github.com/obsproject/obs-studio"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/obsproject/obs-studio",
+      "commit": "7e3aa99811798255bd1a13a6da7260ada76a4d95",
+      "date": "2026-11-16",
+      "score": 6.1
+    },
+    "fetchedAt": "2026-12-05T18:22:50.129Z"
+  },
+  "appwrite": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/appwrite",
+    "candidates": [
+      "https://github.com/appwrite/appwrite"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/appwrite/appwrite",
+      "commit": "42a5430cb8d631b38e5310634b260a0a4334191d",
+      "date": "2026-11-30",
+      "score": 7.4
+    },
+    "fetchedAt": "2026-12-05T18:22:50.181Z"
+  },
+  "maybe": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/maybe",
+    "candidates": [
+      "https://github.com/maybe-finance/maybe"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.204Z"
+  },
+  "firecrawl": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/firecrawl",
+    "candidates": [
+      "https://github.com/firecrawl/firecrawl"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.370Z"
+  },
+  "postiz": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/postiz",
+    "candidates": [
+      "https://github.com/gitroomhq/postiz-app"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.488Z"
+  },
+  "zen-browser": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/zen-browser",
+    "candidates": [
+      "https://github.com/zen-browser/desktop"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.496Z"
+  },
+  "brave": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/brave",
+    "candidates": [
+      "https://github.com/brave/brave-core"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/brave/brave-core",
+      "commit": "6cab091b08ab8ed6014009b5793e109be7ab0267",
+      "date": "2026-11-30",
+      "score": 6.2
+    },
+    "fetchedAt": "2026-12-05T18:22:50.509Z"
+  },
+  "librewolf": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/librewolf",
+    "candidates": [],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:50.584Z"
+  },
+  "ladybird": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/ladybird",
+    "candidates": [
+      "https://github.com/LadybirdBrowser/ladybird",
+      "https://github.com/LadybirdBrowser/ladybird.git"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:50.730Z"
+  },
+  "midori-browser": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/midori-browser",
+    "candidates": [
+      "https://github.com/goastian/midori-desktop"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.895Z"
+  },
+  "tor-browser": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/tor-browser",
+    "candidates": [
+      "https://github.com/boklm/tor-browser-build"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:50.896Z"
+  },
+  "influxdb": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/influxdb",
+    "candidates": [
+      "https://github.com/influxdata/influxdb"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/influxdata/influxdb",
+      "commit": "185688a5a813016c0d26ec10abbad2ca770670ed",
+      "date": "2026-11-16",
+      "score": 6.1
+    },
+    "fetchedAt": "2026-12-05T18:22:50.942Z"
+  },
+  "peertube": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/peertube",
+    "candidates": [
+      "https://github.com/Chocobozzz/PeerTube"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/Chocobozzz/PeerTube",
+      "commit": "604198c043bb3783360c0b6e77b3ffaa6151e2b6",
+      "date": "2026-11-30",
+      "score": 7.6
+    },
+    "fetchedAt": "2026-12-05T18:22:51.073Z"
+  },
+  "swe-agent": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/swe-agent",
+    "candidates": [
+      "https://github.com/SWE-agent/SWE-agent",
+      "https://github.com/features/copilot"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:51.165Z"
+  },
+  "littlelink": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/littlelink",
+    "candidates": [
+      "https://github.com/sethcottle/littlelink"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:51.304Z"
+  },
+  "piwigo": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/piwigo",
+    "candidates": [
+      "https://github.com/Piwigo/Piwigo"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/Piwigo/Piwigo",
+      "commit": "592bdb106a1a00b669e1ecee10e5ac1e0db25be5",
+      "date": "2026-11-30",
+      "score": 5
+    },
+    "fetchedAt": "2026-12-05T18:22:51.438Z"
+  },
+  "espocrm": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/espocrm",
+    "candidates": [
+      "https://github.com/espocrm/espocrm"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/espocrm/espocrm",
+      "commit": "1dab7f0ccbb8613bf85d3290e4b3ddc472dfd73a",
+      "date": "2026-11-30",
+      "score": 4.6
+    },
+    "fetchedAt": "2026-12-05T18:22:51.439Z"
+  },
+  "jellyfin": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/jellyfin",
+    "candidates": [
+      "https://github.com/jellyfin/jellyfin"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/jellyfin/jellyfin",
+      "commit": "ce2884c0efbe3e973d757504a418900fc83671b5",
+      "date": "2026-11-30",
+      "score": 7.6
+    },
+    "fetchedAt": "2026-12-05T18:22:51.568Z"
+  },
+  "pixelfed": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/pixelfed",
+    "candidates": [
+      "https://github.com/pixelfed/pixelfed"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/pixelfed/pixelfed",
+      "commit": "6e924653ae94aa7a5b7e188e7912eb8fd88f2948",
+      "date": "2026-11-09",
+      "score": 6.6
+    },
+    "fetchedAt": "2026-12-05T18:22:51.578Z"
+  },
+  "flipt": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/flipt",
+    "candidates": [
+      "https://github.com/flipt-io/flipt"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/flipt-io/flipt",
+      "commit": "e096b910a1d0feddd59b946ab49aec65ff64e500",
+      "date": "2026-11-30",
+      "score": 6.8
+    },
+    "fetchedAt": "2026-12-05T18:22:51.724Z"
+  },
+  "azimutt": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/azimutt",
+    "candidates": [
+      "https://github.com/azimuttapp/azimutt"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:51.751Z"
+  },
+  "trieve": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/trieve",
+    "candidates": [
+      "https://github.com/devflowinc/trieve"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:51.846Z"
+  },
+  "capgo": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/capgo",
+    "candidates": [
+      "https://github.com/Cap-go/capacitor-updater"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:51.942Z"
+  },
+  "opencloud": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/opencloud",
+    "candidates": [
+      "https://github.com/opencloud-eu/opencloud"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.000Z"
+  },
+  "horilla": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/horilla",
+    "candidates": [
+      "https://github.com/horilla/horilla-hr"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.022Z"
+  },
+  "typemill": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/typemill",
+    "candidates": [
+      "https://github.com/typemill/typemill"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.136Z"
+  },
+  "grit": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/grit",
+    "candidates": [
+      "https://github.com/biomejs/gritql"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.210Z"
+  },
+  "1panel": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/1panel",
+    "candidates": [
+      "https://github.com/1Panel-dev/1Panel"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.298Z"
+  },
+  "languine": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/languine",
+    "candidates": [
+      "https://github.com/languine-ai/languine"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.316Z"
+  },
+  "better-auth": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/better-auth",
+    "candidates": [
+      "https://github.com/better-auth/better-auth"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.468Z"
+  },
+  "cloudquery": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/cloudquery",
+    "candidates": [
+      "https://github.com/cloudquery/cloudquery"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/cloudquery/cloudquery",
+      "commit": "439765e27dd8e6c4de52753e0c7adfc8d878a29e",
+      "date": "2026-11-30",
+      "score": 5.6
+    },
+    "fetchedAt": "2026-12-05T18:22:52.520Z"
+  },
+  "aitable": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/aitable",
+    "candidates": [
+      "https://github.com/apitable/apitable"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.596Z"
+  },
+  "langfuse": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/langfuse",
+    "candidates": [
+      "https://github.com/langfuse/langfuse"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.628Z"
+  },
+  "gumroad": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/gumroad",
+    "candidates": [
+      "https://github.com/antiwork/gumroad"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.725Z"
+  },
+  "gatus": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/gatus",
+    "candidates": [
+      "https://github.com/TwiN/gatus"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.790Z"
+  },
+  "turso": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/turso",
+    "candidates": [
+      "https://github.com/tursodatabase/turso"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.866Z"
+  },
+  "anythingllm": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/anythingllm",
+    "candidates": [
+      "https://github.com/Mintplex-Labs/anything-llm"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:52.900Z"
+  },
+  "bolt-diy": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/bolt-diy",
+    "candidates": [
+      "https://github.com/stackblitz-labs/bolt.diy",
+      "https://github.com/stackblitz-labs/bolt.diy.git"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:53.002Z"
+  },
+  "soketi": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/soketi",
+    "candidates": [
+      "https://github.com/soketi/soketi"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.043Z"
+  },
+  "ferretdb": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/ferretdb",
+    "candidates": [
+      "https://github.com/FerretDB/FerretDB"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.134Z"
+  },
+  "supermemory": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/supermemory",
+    "candidates": [
+      "https://github.com/supermemoryai/supermemory"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.284Z"
+  },
+  "workadventure": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/workadventure",
+    "candidates": [
+      "https://github.com/workadventure/workadventure"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.330Z"
+  },
+  "helicone": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/helicone",
+    "candidates": [
+      "https://github.com/helicone/helicone"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.406Z"
+  },
+  "storj": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/storj",
+    "candidates": [
+      "https://github.com/storj/storj"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/storj/storj",
+      "commit": "3f67f357cc3562bd4e94a2c30252023a78dd0d67",
+      "date": "2026-10-19",
+      "score": 4.3
+    },
+    "fetchedAt": "2026-12-05T18:22:53.518Z"
+  },
+  "leantime": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/leantime",
+    "candidates": [
+      "https://github.com/leantime/leantime"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.572Z"
+  },
+  "digger": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/digger",
+    "candidates": [
+      "https://github.com/diggerhq/digger"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/diggerhq/digger",
+      "commit": "3dc1c51eb94ca04398496a2cd27673901a6f7d22",
+      "date": "2026-11-30",
+      "score": 5.4
+    },
+    "fetchedAt": "2026-12-05T18:22:53.617Z"
+  },
+  "kanri": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/kanri",
+    "candidates": [
+      "https://github.com/kanriapp/kanri"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.674Z"
+  },
+  "immich": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/immich",
+    "candidates": [
+      "https://github.com/immich-app/immich"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.850Z"
+  },
+  "wealthfolio": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/wealthfolio",
+    "candidates": [
+      "https://github.com/wealthfolio/wealthfolio"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.902Z"
+  },
+  "frappe-books": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/frappe-books",
+    "candidates": [
+      "https://github.com/frappe/frappe-books"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:53.916Z"
+  },
+  "cerbos": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/cerbos",
+    "candidates": [
+      "https://github.com/cerbos/cerbos"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/cerbos/cerbos",
+      "commit": "4aaf037415f1caadd5aca7c0e6893cdcb18c2d1b",
+      "date": "2026-11-30",
+      "score": 8.2
+    },
+    "fetchedAt": "2026-12-05T18:22:53.936Z"
+  },
+  "copilotkit": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/copilotkit",
+    "candidates": [
+      "https://github.com/CopilotKit/CopilotKit"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.117Z"
+  },
+  "pearai": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/pearai",
+    "candidates": [
+      "https://github.com/features/copilot",
+      "https://github.com/trypear/pearai-app"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:54.121Z"
+  },
+  "continue": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/continue",
+    "candidates": [
+      "https://github.com/continuedev/continue",
+      "https://github.com/features/copilot"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:54.166Z"
+  },
+  "siyuan": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/siyuan",
+    "candidates": [
+      "https://github.com/siyuan-note/siyuan"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/siyuan-note/siyuan",
+      "commit": "c901a60323f3ad22867145f16ace0cface627b5a",
+      "date": "2026-11-30",
+      "score": 4.9
+    },
+    "fetchedAt": "2026-12-05T18:22:54.220Z"
+  },
+  "yaak": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/yaak",
+    "candidates": [
+      "https://github.com/mountain-loop/yaak"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.448Z"
+  },
+  "kutt": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/kutt",
+    "candidates": [
+      "https://github.com/thedevs-network/kutt"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/thedevs-network/kutt",
+      "commit": "029da42b2459693681886665589fd9512d6b473c",
+      "date": "2026-11-02",
+      "score": 3.8
+    },
+    "fetchedAt": "2026-12-05T18:22:54.460Z"
+  },
+  "swetrix": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/swetrix",
+    "candidates": [
+      "https://github.com/Swetrix/swetrix"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.462Z"
+  },
+  "prisme-analytics": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/prisme-analytics",
+    "candidates": [
+      "https://github.com/prismelabs/analytics"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.566Z"
+  },
+  "onlook": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/onlook",
+    "candidates": [
+      "https://github.com/onlook-dev/onlook"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.820Z"
+  },
+  "webstudio": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/webstudio",
+    "candidates": [
+      "https://github.com/webstudio-is/webstudio"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:54.838Z"
+  },
+  "drupal": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/drupal",
+    "candidates": [
+      "https://github.com/drupal/drupal"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/drupal/drupal",
+      "commit": "06649e36676ee735edfaeef78ea132a0350b412d",
+      "date": "2026-11-30",
+      "score": 3.9
+    },
+    "fetchedAt": "2026-12-05T18:22:54.854Z"
+  },
+  "craft-cms": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/craft-cms",
+    "candidates": [
+      "https://github.com/craftcms/cms"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/craftcms/cms",
+      "commit": "293830936678ac1a5fb4899da6c53ec1dae8350d",
+      "date": "2026-11-30",
+      "score": 6.3
+    },
+    "fetchedAt": "2026-12-05T18:22:54.869Z"
+  },
+  "silex": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/silex",
+    "candidates": [
+      "https://github.com/silexlabs/Silex"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/silexlabs/Silex",
+      "commit": "1508b84a137579076764d816723edab96bad8287",
+      "date": "2026-11-23",
+      "score": 6.8
+    },
+    "fetchedAt": "2026-12-05T18:22:55.148Z"
+  },
+  "letta": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/letta",
+    "candidates": [
+      "https://github.com/letta-ai/letta-code"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.176Z"
+  },
+  "khoj": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/khoj",
+    "candidates": [
+      "https://github.com/khoj-ai/khoj"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.238Z"
+  },
+  "fullmoon": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/fullmoon",
+    "candidates": [
+      "https://github.com/mainframecomputer/fullmoon-ios"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.264Z"
+  },
+  "codeedit": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/codeedit",
+    "candidates": [
+      "https://github.com/CodeEditApp/CodeEdit"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.417Z"
+  },
+  "open-webui": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/open-webui",
+    "candidates": [
+      "https://github.com/open-webui/open-webui"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.464Z"
+  },
+  "sharex": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/sharex",
+    "candidates": [
+      "https://github.com/ShareX/ShareX"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/ShareX/ShareX",
+      "commit": "9a806cad31da045b8d474f406a2ddc20280a86df",
+      "date": "2026-11-30",
+      "score": 7.1
+    },
+    "fetchedAt": "2026-12-05T18:22:55.615Z"
+  },
+  "leon": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/leon",
+    "candidates": [
+      "https://github.com/leon-ai/leon"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.615Z"
+  },
+  "erpnext": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/erpnext",
+    "candidates": [
+      "https://github.com/frappe/erpnext",
+      "https://github.com/frappe/frappe_docker"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:55.674Z"
+  },
+  "kap": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/kap",
+    "candidates": [
+      "https://github.com/wulkano/kap"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.762Z"
+  },
+  "authentik": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/authentik",
+    "candidates": [
+      "https://github.com/goauthentik/authentik"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.916Z"
+  },
+  "mautic": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/mautic",
+    "candidates": [
+      "https://github.com/mautic/mautic"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/mautic/mautic",
+      "commit": "fa25f15fd992f6fc64ca5f12a28d1c11dc0f1f8d",
+      "date": "2026-11-23",
+      "score": 6.4
+    },
+    "fetchedAt": "2026-12-05T18:22:55.920Z"
+  },
+  "zitadel": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/zitadel",
+    "candidates": [
+      "https://github.com/zitadel/zitadel"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:55.946Z"
+  },
+  "logto": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/logto",
+    "candidates": [
+      "https://github.com/logto-io/logto"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:56.033Z"
+  },
+  "dub": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/dub",
+    "candidates": [
+      "https://github.com/dubinc/dub",
+      "https://github.com/dubinc/dub.link"
+    ],
+    "status": "needs-repository-review",
+    "fetchedAt": "2026-12-05T18:22:56.218Z"
+  },
+  "affine": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/affine",
+    "candidates": [
+      "https://github.com/toeverything/AFFiNE"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:56.254Z"
+  },
+  "medusa": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/medusa",
+    "candidates": [
+      "https://github.com/medusajs/medusa"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/medusajs/medusa",
+      "commit": "8a43169b555ce1f7b3358ebd50016e076f57f3ba",
+      "date": "2026-11-23",
+      "score": 6.7
+    },
+    "fetchedAt": "2026-12-05T18:22:56.270Z"
+  },
+  "openproject": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/openproject",
+    "candidates": [
+      "https://github.com/opf/openproject"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/opf/openproject",
+      "commit": "7698dc7e259ae2da03c50b75b910a27ac6f2889e",
+      "date": "2026-11-16",
+      "score": 6.9
+    },
+    "fetchedAt": "2026-12-05T18:22:56.296Z"
+  },
+  "wekan": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/wekan",
+    "candidates": [
+      "https://github.com/wekan/wekan"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/wekan/wekan",
+      "commit": "66df7270fc7c4c29456b5cbe141626ba0334f2e0",
+      "date": "2026-11-30",
+      "score": 4.6
+    },
+    "fetchedAt": "2026-12-05T18:22:56.485Z"
+  },
+  "wordpress": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/wordpress",
+    "candidates": [
+      "https://github.com/WordPress/WordPress"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/WordPress/WordPress",
+      "commit": "062e32939ff3971b127856264104e4c48121594a",
+      "date": "2026-11-30",
+      "score": 3.5
+    },
+    "fetchedAt": "2026-12-05T18:22:56.542Z"
+  },
+  "suitecrm": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/suitecrm",
+    "candidates": [
+      "https://github.com/SuiteCRM/SuiteCRM"
+    ],
+    "status": "scorecard-unavailable",
+    "fetchedAt": "2026-12-05T18:22:56.572Z"
+  },
+  "owncloud": {
+    "directoryUrl": "https://www.opensourcealternatives.to/item/owncloud",
+    "candidates": [
+      "https://github.com/owncloud/core"
+    ],
+    "status": "candidate",
+    "scorecard": {
+      "url": "https://api.securityscorecards.dev/projects/github.com/owncloud/core",
+      "commit": "b6eee2c70b1e79a88fd01b0d3e507a7a2bf33ea7",
+      "date": "2026-11-30",
+      "score": 7.5
+    },
+    "fetchedAt": "2026-12-05T18:22:56.663Z"
+  }
+}

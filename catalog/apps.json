@@ -1,0 +1,2316 @@
+[
+  {
+    "slug": "appflowy",
+    "name": "AppFlowy",
+    "tagline": "Open workspace for notes, projects, and knowledge.",
+    "description": "An open-source alternative to Notion for local-first notes and collaborative workspaces.",
+    "category": "Productivity",
+    "icon": "A",
+    "accent": "#6b6ff8",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "notes",
+      "wiki",
+      "projects",
+      "collaboration",
+      "notion"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://appflowy.com/download"
+    }
+  },
+  {
+    "slug": "anytype",
+    "name": "Anytype",
+    "tagline": "Private, local-first knowledge and notes.",
+    "description": "A privacy-focused tool for objects, notes, tasks, and connected knowledge.",
+    "category": "Productivity",
+    "icon": "N",
+    "accent": "#1f9f79",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "notes",
+      "knowledge",
+      "objects",
+      "privacy",
+      "pkm"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://anytype.io/download"
+    }
+  },
+  {
+    "slug": "vaultwarden",
+    "name": "Vaultwarden",
+    "tagline": "Keep every password in your own vault.",
+    "description": "A lightweight, self-hosted password manager compatible with Bitwarden clients.",
+    "category": "Security",
+    "icon": "V",
+    "accent": "#4f71dc",
+    "ports": [
+      "8090:80"
+    ],
+    "volumes": [
+      "vaultwarden-data:/data"
+    ],
+    "tags": [
+      "password",
+      "vault",
+      "security",
+      "credentials",
+      "bitwarden"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://github.com/dani-garcia/vaultwarden/releases"
+    }
+  },
+  {
+    "slug": "homebox",
+    "name": "Homebox",
+    "tagline": "Inventory a home, collection, or lab.",
+    "description": "A simple, fast inventory system for household items and collections.",
+    "category": "Organization",
+    "icon": "H",
+    "accent": "#38a169",
+    "ports": [
+      "7745:7745"
+    ],
+    "volumes": [
+      "homebox-data:/data"
+    ],
+    "tags": [
+      "inventory",
+      "assets",
+      "home",
+      "collection",
+      "organization"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://hay-kot.github.io/homebox/quick-start/"
+    }
+  },
+  {
+    "slug": "zed",
+    "name": "Zed: Open Source Alternative to Cursor and JetBrains",
+    "tagline": "Zed is a high-performance open source code editor with built-in multiplayer collaboration and native AI code assistance, written in Rust. GPL-3.0 for the editor; AGPL-3.0 for the collaboration server.",
+    "description": "Zed is a high-performance open source code editor with built-in multiplayer collaboration and native AI code assistance, written in Rust. GPL-3.0 for the editor; AGPL-3.0 for the collaboration server.",
+    "category": "Open Source",
+    "icon": "Z",
+    "accent": "hsl(233 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "zed",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "podman",
+      "runtime": "Podman OCI container",
+      "url": "https://www.opensourcealternatives.to/item/zed"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/zed"
+  },
+  {
+    "slug": "notesnook",
+    "name": "Notesnook: Open Source Alternative to Evernote and Standard Notes",
+    "tagline": "Secure private notes with end-to-end encrypted sync across desktop, mobile, and web.",
+    "description": "Secure private notes with end-to-end encrypted sync across desktop, mobile, and web.",
+    "category": "Open Source",
+    "icon": "N",
+    "accent": "hsl(118 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "notesnook",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/notesnook"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/notesnook"
+  },
+  {
+    "slug": "cap",
+    "name": "Cap: Open Source Alternative to Loom and Camtasia",
+    "tagline": "Cap is an open source screen recorder and async video messaging tool for macOS and Windows, with custom S3 bucket support to keep recordings in your own cloud storage. AGPL-3.0 licensed.",
+    "description": "Cap is an open source screen recorder and async video messaging tool for macOS and Windows, with custom S3 bucket support to keep recordings in your own cloud storage. AGPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(338 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "cap",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/cap"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/cap"
+  },
+  {
+    "slug": "scira",
+    "name": "Scira: Open Source Alternative to Perplexity AI and Algolia",
+    "tagline": "Search the web with cited AI answers from a self-hosted AGPL engine. Best for builders who want a Perplexity-style workflow they can inspect.",
+    "description": "Search the web with cited AI answers from a self-hosted AGPL engine. Best for builders who want a Perplexity-style workflow they can inspect.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(200 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "scira",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/scira"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/scira"
+  },
+  {
+    "slug": "rocketchat",
+    "name": "Rocket.Chat: Open Source Alternative to Microsoft Teams",
+    "tagline": "Rocket.Chat is a self-hosted team messaging platform with real-time chat, voice, video, and omnichannel customer support in one open source deployment. MIT licensed Community Edition; supports air-gapped networks.",
+    "description": "Rocket.Chat is a self-hosted team messaging platform with real-time chat, voice, video, and omnichannel customer support in one open source deployment. MIT licensed Community Edition; supports air-gapped networks.",
+    "category": "Open Source",
+    "icon": "R",
+    "accent": "hsl(276 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "rocketchat",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/rocketchat"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/rocketchat"
+  },
+  {
+    "slug": "excalidraw",
+    "name": "Excalidraw: Open Source Alternative to Miro and FigJam",
+    "tagline": "Collaborate on diagrams, wireframes, and whiteboards in an open source canvas with end-to-end encrypted sessions and MIT-licensed self-hosting.",
+    "description": "Collaborate on diagrams, wireframes, and whiteboards in an open source canvas with end-to-end encrypted sessions and MIT-licensed self-hosting.",
+    "category": "Open Source",
+    "icon": "E",
+    "accent": "hsl(206 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "excalidraw",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/excalidraw"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/excalidraw"
+  },
+  {
+    "slug": "karakeep",
+    "name": "Karakeep: Open Source Alternative to mymind and Markwise",
+    "tagline": "Manage saved links, notes, and images with a self-hosted bookmark manager that uses AI auto-tagging to keep research searchable. AGPL-3.0, Docker-ready.",
+    "description": "Manage saved links, notes, and images with a self-hosted bookmark manager that uses AI auto-tagging to keep research searchable. AGPL-3.0, Docker-ready.",
+    "category": "Open Source",
+    "icon": "K",
+    "accent": "hsl(10 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "karakeep",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/karakeep"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/karakeep"
+  },
+  {
+    "slug": "bluesky",
+    "name": "Bluesky: Open Source Alternative to X (formerly Twitter) Premium",
+    "tagline": "Build a decentralized social presence on the AT Protocol, with portable identity, a self-hostable PDS, and MIT-licensed code.",
+    "description": "Build a decentralized social presence on the AT Protocol, with portable identity, a self-hostable PDS, and MIT-licensed code.",
+    "category": "Open Source",
+    "icon": "B",
+    "accent": "hsl(169 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "bluesky",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/bluesky"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/bluesky"
+  },
+  {
+    "slug": "discourse",
+    "name": "Discourse: Open Source Alternative to Bettermode",
+    "tagline": "Host an open source forum and community platform with real-time chat, AI moderation, and portable data. GPL-2.0 licensed; self-host with Docker.",
+    "description": "Host an open source forum and community platform with real-time chat, AI moderation, and portable data. GPL-2.0 licensed; self-host with Docker.",
+    "category": "Open Source",
+    "icon": "D",
+    "accent": "hsl(63 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "discourse",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/discourse"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/discourse"
+  },
+  {
+    "slug": "void",
+    "name": "Void: Open Source Alternative to Cursor and GitHub Copilot",
+    "tagline": "Edit code with an open source AI editor that routes requests directly to your chosen LLM provider.",
+    "description": "Edit code with an open source AI editor that routes requests directly to your chosen LLM provider.",
+    "category": "Open Source",
+    "icon": "V",
+    "accent": "hsl(164 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "void",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/void"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/void"
+  },
+  {
+    "slug": "posthog",
+    "name": "PostHog: Open Source Alternative to Amplitude and Mixpanel",
+    "tagline": "PostHog is an open source product analytics platform combining event tracking, session replay, feature flags, A/B testing, and surveys in one self-hosted deployment. MIT licensed; self-host free or use PostHog Cloud.",
+    "description": "PostHog is an open source product analytics platform combining event tracking, session replay, feature flags, A/B testing, and surveys in one self-hosted deployment. MIT licensed; self-host free or use PostHog Cloud.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(272 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "posthog",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/posthog"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/posthog"
+  },
+  {
+    "slug": "automa",
+    "name": "Automa: Open Source Alternative to Axiom.ai and UiPath",
+    "tagline": "Automate browser tasks with a no-code extension that scrapes pages, fills forms, schedules workflows, and runs locally.",
+    "description": "Automate browser tasks with a no-code extension that scrapes pages, fills forms, schedules workflows, and runs locally.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(149 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "automa",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/automa"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/automa"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "tagline": "Build powerful local automations.",
+    "description": "An extensible workflow automation platform with a visual node editor.",
+    "category": "Automation",
+    "icon": "n",
+    "accent": "#ff6d5a",
+    "dockerImage": "n8nio/n8n",
+    "ports": [
+      "5678:5678"
+    ],
+    "volumes": [
+      "n8n-data:/home/node/.n8n"
+    ],
+    "tags": [
+      "automation",
+      "workflows",
+      "integrations",
+      "zapier",
+      "api"
+    ],
+    "install": {
+      "mode": "podman",
+      "runtime": "Podman OCI container",
+      "url": null
+    },
+    "compose": "services:\n  n8n:\n    image: n8nio/n8n:latest\n    ports:\n      - \"5678:5678\"\n    volumes:\n      - n8n-data:/home/node/.n8n\n    environment:\n      N8N_HOST: localhost\n    restart: unless-stopped\nvolumes:\n  n8n-data:"
+  },
+  {
+    "slug": "supabase",
+    "name": "Supabase: Open Source Alternative to Firebase and AWS Amplify",
+    "tagline": "Build PostgreSQL-backed auth, storage, real-time APIs, and edge functions on an open source Firebase alternative you can self-host with Docker Compose.",
+    "description": "Build PostgreSQL-backed auth, storage, real-time APIs, and edge functions on an open source Firebase alternative you can self-host with Docker Compose.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(60 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "supabase",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/supabase"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/supabase"
+  },
+  {
+    "slug": "hoppscotch",
+    "name": "Hoppscotch: Open Source Alternative to Postman and Insomnia",
+    "tagline": "Manage API testing across REST, GraphQL, WebSocket, and MQTT with a self-hosted MIT-licensed Postman alternative that keeps requests on your infrastructure.",
+    "description": "Manage API testing across REST, GraphQL, WebSocket, and MQTT with a self-hosted MIT-licensed Postman alternative that keeps requests on your infrastructure.",
+    "category": "Open Source",
+    "icon": "H",
+    "accent": "hsl(255 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "hoppscotch",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/hoppscotch"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/hoppscotch"
+  },
+  {
+    "slug": "obs-studio",
+    "name": "OBS Studio: Open Source Alternative to vMix",
+    "tagline": "OBS Studio is free, open source software for live streaming and screen recording with multi-source scene composition, hardware-accelerated encoding, and direct streaming to Twitch, YouTube, and any RTMP destination. GPL-2.0 licensed.",
+    "description": "OBS Studio is free, open source software for live streaming and screen recording with multi-source scene composition, hardware-accelerated encoding, and direct streaming to Twitch, YouTube, and any RTMP destination. GPL-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(115 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "obs studio",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/obs-studio"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/obs-studio"
+  },
+  {
+    "slug": "appwrite",
+    "name": "Appwrite: Open Source Alternative to Firebase and AWS Amplify",
+    "tagline": "Build self-hosted app backends with Appwrite&#x27;s auth, databases, storage, functions, and real-time messaging in one open source platform.",
+    "description": "Build self-hosted app backends with Appwrite&#x27;s auth, databases, storage, functions, and real-time messaging in one open source platform.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(126 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "appwrite",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/appwrite"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/appwrite"
+  },
+  {
+    "slug": "maybe",
+    "name": "Maybe: Open Source Alternative to Monarch Money",
+    "tagline": "Track budgets, net worth, and investments on your own server with Maybe, an AGPL-3.0 personal finance app with Plaid sync and CSV imports.",
+    "description": "Track budgets, net worth, and investments on your own server with Maybe, an AGPL-3.0 personal finance app with Plaid sync and CSV imports.",
+    "category": "Open Source",
+    "icon": "M",
+    "accent": "hsl(136 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "maybe",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/maybe"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/maybe"
+  },
+  {
+    "slug": "firecrawl",
+    "name": "Firecrawl: Open Source Alternative to Apify and Bright Data",
+    "tagline": "Firecrawl is an open source web scraping API for AI that turns websites into clean markdown or structured JSON for LLM and RAG pipelines. AGPL-3.0.",
+    "description": "Firecrawl is an open source web scraping API for AI that turns websites into clean markdown or structured JSON for LLM and RAG pipelines. AGPL-3.0.",
+    "category": "Open Source",
+    "icon": "F",
+    "accent": "hsl(223 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "firecrawl",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/firecrawl"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/firecrawl"
+  },
+  {
+    "slug": "postiz",
+    "name": "Postiz: Open Source Alternative to Hootsuite and Buffer",
+    "tagline": "Postiz is an open source social media management platform for scheduling content across 20+ networks, with AI content generation and team collaboration. AGPL-3.0 licensed, self-hostable.",
+    "description": "Postiz is an open source social media management platform for scheduling content across 20+ networks, with AI content generation and team collaboration. AGPL-3.0 licensed, self-hostable.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(295 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "postiz",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/postiz"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/postiz"
+  },
+  {
+    "slug": "zen-browser",
+    "name": "Zen Browser: Open Source Alternative to SigmaOS and Brave Browser",
+    "tagline": "Browse the web in a privacy-focused Firefox fork with workspaces, split view, and Compact Mode for distraction-free sessions.",
+    "description": "Browse the web in a privacy-focused Firefox fork with workspaces, split view, and Compact Mode for distraction-free sessions.",
+    "category": "Open Source",
+    "icon": "Z",
+    "accent": "hsl(22 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "zen browser",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/zen-browser"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/zen-browser"
+  },
+  {
+    "slug": "brave",
+    "name": "Brave: Open Source Alternative to Google Chrome",
+    "tagline": "Brave is a privacy-first Chromium-based browser with built-in ad blocking, tracker blocking, and fingerprinting protection that replaces Chrome without requiring extension installs. MPL-2.0 licensed.",
+    "description": "Brave is a privacy-first Chromium-based browser with built-in ad blocking, tracker blocking, and fingerprinting protection that replaces Chrome without requiring extension installs. MPL-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "B",
+    "accent": "hsl(48 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "brave",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/brave"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/brave"
+  },
+  {
+    "slug": "librewolf",
+    "name": "LibreWolf: Open Source Alternative to Brave Browser",
+    "tagline": "Secure Firefox browsing with telemetry removed, strict tracking protection, and uBlock Origin pre-installed by default.",
+    "description": "Secure Firefox browsing with telemetry removed, strict tracking protection, and uBlock Origin pre-installed by default.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(306 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "librewolf",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/librewolf"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/librewolf"
+  },
+  {
+    "slug": "tor-browser",
+    "name": "Tor Browser: Open Source Alternative to NordVPN and ExpressVPN",
+    "tagline": "Secure your identity and location with an open source browser that routes web traffic through the Tor network.",
+    "description": "Secure your identity and location with an open source browser that routes web traffic through the Tor network.",
+    "category": "Open Source",
+    "icon": "T",
+    "accent": "hsl(62 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "tor browser",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/tor-browser"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/tor-browser"
+  },
+  {
+    "slug": "ladybird",
+    "name": "Ladybird: Open Source Alternative to Google Chrome",
+    "tagline": "Ladybird is an independent open source web browser built entirely from scratch with its own rendering engine, no code from Chrome or Firefox, and nonprofit governance. BSD-2-Clause and Apache-2.0 licensed.",
+    "description": "Ladybird is an independent open source web browser built entirely from scratch with its own rendering engine, no code from Chrome or Firefox, and nonprofit governance. BSD-2-Clause and Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(245 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "ladybird",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/ladybird"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/ladybird"
+  },
+  {
+    "slug": "midori-browser",
+    "name": "Midori Browser: Open Source Alternative to Google Chrome",
+    "tagline": "Midori Browser is a lightweight, privacy-focused web browser for Windows, Linux, and Android with built-in tracker blocking, DNS-over-HTTPS, and no telemetry collection. GPL-3.0 licensed.",
+    "description": "Midori Browser is a lightweight, privacy-focused web browser for Windows, Linux, and Android with built-in tracker blocking, DNS-over-HTTPS, and no telemetry collection. GPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "M",
+    "accent": "hsl(337 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "midori browser",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/midori-browser"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/midori-browser"
+  },
+  {
+    "slug": "influxdb",
+    "name": "InfluxDB: Open Source Alternative to Amazon Timestream",
+    "tagline": "Query high-frequency metrics and sensor data with an open source time series database built for real-time ingest and SQL analytics.",
+    "description": "Query high-frequency metrics and sensor data with an open source time series database built for real-time ingest and SQL analytics.",
+    "category": "Open Source",
+    "icon": "I",
+    "accent": "hsl(284 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "influxdb",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/influxdb"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/influxdb"
+  },
+  {
+    "slug": "peertube",
+    "name": "PeerTube: Open Source Alternative to Vimeo and Wistia",
+    "tagline": "Host a federated video platform you control, with ActivityPub discovery, WebTorrent delivery, and no YouTube lock-in.",
+    "description": "Host a federated video platform you control, with ActivityPub discovery, WebTorrent delivery, and no YouTube lock-in.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(166 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "peertube",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/peertube"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/peertube"
+  },
+  {
+    "slug": "swe-agent",
+    "name": "SWE-agent: Open Source Alternative to Devin AI and GitHub Copilot",
+    "tagline": "SWE-agent is an open source AI agent from Princeton that autonomously resolves GitHub issues and performs coding tasks by giving LLMs a structured interface to edit files, run tests, and navigate codebases. MIT licensed.",
+    "description": "SWE-agent is an open source AI agent from Princeton that autonomously resolves GitHub issues and performs coding tasks by giving LLMs a structured interface to edit files, run tests, and navigate codebases. MIT licensed.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(177 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "swe agent",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/swe-agent"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/swe-agent"
+  },
+  {
+    "slug": "littlelink",
+    "name": "LittleLink: Open Source Alternative to Linktree, Beacons and Koji",
+    "tagline": "Host a self-owned link-in-bio page with a static HTML and CSS template that replaces Linktree on any basic web host. MIT licensed.",
+    "description": "Host a self-owned link-in-bio page with a static HTML and CSS template that replaces Linktree on any basic web host. MIT licensed.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(88 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "littlelink",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/littlelink"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/littlelink"
+  },
+  {
+    "slug": "piwigo",
+    "name": "Piwigo: Open Source Alternative to SmugMug",
+    "tagline": "Piwigo is a self-hosted photo management platform for organizing and publishing large image libraries with album hierarchies, access controls, and a plugin ecosystem. GPL-2.0 licensed, runs on any PHP/MySQL server.",
+    "description": "Piwigo is a self-hosted photo management platform for organizing and publishing large image libraries with album hierarchies, access controls, and a plugin ecosystem. GPL-2.0 licensed, runs on any PHP/MySQL server.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(141 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "piwigo",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/piwigo"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/piwigo"
+  },
+  {
+    "slug": "espocrm",
+    "name": "EspoCRM: Open Source Alternative to Salesforce Sales Cloud",
+    "tagline": "EspoCRM is a self-hosted open source CRM for managing contacts, deals, and campaigns without Salesforce or HubSpot costs. GPL-3.0 licensed, runs on any PHP server or Docker.",
+    "description": "EspoCRM is a self-hosted open source CRM for managing contacts, deals, and campaigns without Salesforce or HubSpot costs. GPL-3.0 licensed, runs on any PHP server or Docker.",
+    "category": "Open Source",
+    "icon": "E",
+    "accent": "hsl(191 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "espocrm",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/espocrm"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/espocrm"
+  },
+  {
+    "slug": "jellyfin",
+    "name": "Jellyfin: Open Source Alternative to Plex, Emby and Netflix",
+    "tagline": "Jellyfin is an open source media server that streams your movies, TV shows, and music to any device from your own hardware. GPL-2.0 licensed, with no subscription required for remote access.",
+    "description": "Jellyfin is an open source media server that streams your movies, TV shows, and music to any device from your own hardware. GPL-2.0 licensed, with no subscription required for remote access.",
+    "category": "Open Source",
+    "icon": "J",
+    "accent": "hsl(275 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "jellyfin",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/jellyfin"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/jellyfin"
+  },
+  {
+    "slug": "pixelfed",
+    "name": "Pixelfed: Open Source Alternative to Flickr, 500px and SmugMug",
+    "tagline": "Pixelfed is a federated, open source photo sharing platform compatible with the Fediverse, where each server is independent and photos never flow through a central corporate platform. AGPL-3.0 licensed, self-host with Docker.",
+    "description": "Pixelfed is a federated, open source photo sharing platform compatible with the Fediverse, where each server is independent and photos never flow through a central corporate platform. AGPL-3.0 licensed, self-host with Docker.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(161 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "pixelfed",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/pixelfed"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/pixelfed"
+  },
+  {
+    "slug": "azimutt",
+    "name": "Azimutt: Open Source Alternative to SqlDBM",
+    "tagline": "Azimutt is an open source database schema visualizer for exploring, documenting, and analyzing complex schemas with interactive entity-relationship diagrams. MIT licensed, works with relational and document databases.",
+    "description": "Azimutt is an open source database schema visualizer for exploring, documenting, and analyzing complex schemas with interactive entity-relationship diagrams. MIT licensed, works with relational and document databases.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(184 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "azimutt",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/azimutt"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/azimutt"
+  },
+  {
+    "slug": "flipt",
+    "name": "Flipt: Open Source Alternative to LaunchDarkly and Split",
+    "tagline": "Flipt is a self-hosted feature flag tool that stores and evaluates flags on your infrastructure with Git-native definitions and zero evaluation data sent to external services. Apache-2.0 licensed.",
+    "description": "Flipt is a self-hosted feature flag tool that stores and evaluates flags on your infrastructure with Git-native definitions and zero evaluation data sent to external services. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "F",
+    "accent": "hsl(303 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "flipt",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/flipt"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/flipt"
+  },
+  {
+    "slug": "trieve",
+    "name": "Trieve: Open Source Alternative to Algolia",
+    "tagline": "Search documents and AI apps with Trieve, an open source platform for hybrid retrieval, recommendations, and self-hosted RAG APIs.",
+    "description": "Search documents and AI apps with Trieve, an open source platform for hybrid retrieval, recommendations, and self-hosted RAG APIs.",
+    "category": "Open Source",
+    "icon": "T",
+    "accent": "hsl(231 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "trieve",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/trieve"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/trieve"
+  },
+  {
+    "slug": "capgo",
+    "name": "Capgo: Open Source Alternative to Capawesome Cloud and Appcircle",
+    "tagline": "Capgo delivers over-the-air live updates to Capacitor mobile apps without App Store or Google Play review delays. End-to-end encrypted, self-hostable or cloud-hosted. LGPL-3.0 licensed.",
+    "description": "Capgo delivers over-the-air live updates to Capacitor mobile apps without App Store or Google Play review delays. End-to-end encrypted, self-hostable or cloud-hosted. LGPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(162 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "capgo",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/capgo"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/capgo"
+  },
+  {
+    "slug": "opencloud",
+    "name": "OpenCloud: Open Source Alternative to Box and Microsoft 365",
+    "tagline": "OpenCloud is an open source file sync and sharing platform for organizations that need data sovereignty: self-hosted, S3-compatible storage, and a modern web collaboration interface. Apache-2.0 licensed.",
+    "description": "OpenCloud is an open source file sync and sharing platform for organizations that need data sovereignty: self-hosted, S3-compatible storage, and a modern web collaboration interface. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(283 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "opencloud",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/opencloud"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/opencloud"
+  },
+  {
+    "slug": "horilla",
+    "name": "Horilla: Open Source Alternative to ADP Workforce Now and Gusto",
+    "tagline": "Manage recruiting, onboarding, attendance, payroll, leave, and performance reviews with a self-hosted open source Django HRMS.",
+    "description": "Manage recruiting, onboarding, attendance, payroll, leave, and performance reviews with a self-hosted open source Django HRMS.",
+    "category": "Open Source",
+    "icon": "H",
+    "accent": "hsl(155 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "horilla",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/horilla"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/horilla"
+  },
+  {
+    "slug": "typemill",
+    "name": "Typemill: Open Source Alternative to GitBook and Document360",
+    "tagline": "Build documentation sites, user manuals, and handbooks in Markdown with a flat-file PHP CMS that needs no database and exports to PDF and EPUB.",
+    "description": "Build documentation sites, user manuals, and handbooks in Markdown with a flat-file PHP CMS that needs no database and exports to PDF and EPUB.",
+    "category": "Open Source",
+    "icon": "T",
+    "accent": "hsl(234 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "typemill",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/typemill"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/typemill"
+  },
+  {
+    "slug": "grit",
+    "name": "Grit: Open Source Alternative to Moderne, SonarQube and Qodo",
+    "tagline": "Automate large-scale code migrations with GritQL, an MIT-licensed open source tool for framework upgrades, refactors, and API cleanup.",
+    "description": "Automate large-scale code migrations with GritQL, an MIT-licensed open source tool for framework upgrades, refactors, and API cleanup.",
+    "category": "Open Source",
+    "icon": "G",
+    "accent": "hsl(78 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "grit",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/grit"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/grit"
+  },
+  {
+    "slug": "1panel",
+    "name": "1Panel: Open Source Alternative to cPanel & WHM and Plesk",
+    "tagline": "Manage Linux servers with a web UI for Docker apps, websites, databases, SSL, and backups. GPL-3.0 licensed for self-hosters.",
+    "description": "Manage Linux servers with a web UI for Docker apps, websites, databases, SSL, and backups. GPL-3.0 licensed for self-hosters.",
+    "category": "Open Source",
+    "icon": "1",
+    "accent": "hsl(307 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "1panel",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/1panel"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/1panel"
+  },
+  {
+    "slug": "languine",
+    "name": "Languine: Open Source Alternative to Phrase and Lokalise",
+    "tagline": "Languine is an open source AI localization tool that automatically translates new and changed strings in your codebase via CLI or CI/CD pipeline, keeping translation files in sync with code changes. Apache-2.0 licensed.",
+    "description": "Languine is an open source AI localization tool that automatically translates new and changed strings in your codebase via CLI or CI/CD pipeline, keeping translation files in sync with code changes. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(207 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "languine",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/languine"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/languine"
+  },
+  {
+    "slug": "better-auth",
+    "name": "Better Auth: Open Source Alternative to Clerk, Auth0 and Okta",
+    "tagline": "Secure TypeScript apps with self-hosted auth covering MFA, social login, passkeys, multi-tenancy, and enterprise SSO with no cloud fees.",
+    "description": "Secure TypeScript apps with self-hosted auth covering MFA, social login, passkeys, multi-tenancy, and enterprise SSO with no cloud fees.",
+    "category": "Open Source",
+    "icon": "B",
+    "accent": "hsl(5 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "better auth",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/better-auth"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/better-auth"
+  },
+  {
+    "slug": "cloudquery",
+    "name": "CloudQuery: Open Source Alternative to Wiz and Flexera",
+    "tagline": "CloudQuery is an open source cloud asset inventory platform that syncs infrastructure data from AWS, GCP, Azure, and 150+ providers into your own SQL database for security, compliance, and cost queries. MPL-2.0 licensed.",
+    "description": "CloudQuery is an open source cloud asset inventory platform that syncs infrastructure data from AWS, GCP, Azure, and 150+ providers into your own SQL database for security, compliance, and cost queries. MPL-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(341 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "cloudquery",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/cloudquery"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/cloudquery"
+  },
+  {
+    "slug": "aitable",
+    "name": "AITable: Open Source Alternative to Smartsheet and monday.com",
+    "tagline": "Build self-hosted Airtable-style apps with an AGPL visual database, API access, forms, automations, and 6,000+ app integrations.",
+    "description": "Build self-hosted Airtable-style apps with an AGPL visual database, API access, forms, automations, and 6,000+ app integrations.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(154 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "aitable",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/aitable"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/aitable"
+  },
+  {
+    "slug": "langfuse",
+    "name": "Langfuse: Open Source Alternative to LangSmith and Arize AI",
+    "tagline": "Langfuse is an open source LLM observability platform for tracing prompts, debugging AI chains, and monitoring inference costs in production. MIT licensed, self-hosted via Docker.",
+    "description": "Langfuse is an open source LLM observability platform for tracing prompts, debugging AI chains, and monitoring inference costs in production. MIT licensed, self-hosted via Docker.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(145 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "langfuse",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/langfuse"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/langfuse"
+  },
+  {
+    "slug": "gumroad",
+    "name": "Gumroad: Open Source Alternative to Lemon Squeezy and Payhip",
+    "tagline": "Gumroad is an open source creator commerce platform for selling digital products, memberships, and subscriptions directly to your audience. AGPL-3.0 licensed; the full codebase is available on GitHub.",
+    "description": "Gumroad is an open source creator commerce platform for selling digital products, memberships, and subscriptions directly to your audience. AGPL-3.0 licensed; the full codebase is available on GitHub.",
+    "category": "Open Source",
+    "icon": "G",
+    "accent": "hsl(39 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "gumroad",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/gumroad"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/gumroad"
+  },
+  {
+    "slug": "gatus",
+    "name": "Gatus: Open Source Alternative to UptimeRobot",
+    "tagline": "Gatus is a self-hosted endpoint health monitoring tool that checks services on a schedule, sends alerts via Slack or PagerDuty, and displays a public status page automatically. Apache-2.0 licensed, written in Go.",
+    "description": "Gatus is a self-hosted endpoint health monitoring tool that checks services on a schedule, sends alerts via Slack or PagerDuty, and displays a public status page automatically. Apache-2.0 licensed, written in Go.",
+    "category": "Open Source",
+    "icon": "G",
+    "accent": "hsl(248 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "gatus",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/gatus"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/gatus"
+  },
+  {
+    "slug": "turso",
+    "name": "Turso: Open Source Alternative to Cloudflare D1 and SQLite Cloud",
+    "tagline": "Run a SQLite-compatible, in-process SQL database in Rust with async I/O, MVCC concurrent writes, and language bindings for seven runtimes.",
+    "description": "Run a SQLite-compatible, in-process SQL database in Rust with async I/O, MVCC concurrent writes, and language bindings for seven runtimes.",
+    "category": "Open Source",
+    "icon": "T",
+    "accent": "hsl(213 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "turso",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/turso"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/turso"
+  },
+  {
+    "slug": "anythingllm",
+    "name": "AnythingLLM: Open Source Alternative to ChatGPT and Glean",
+    "tagline": "Run private document chat and AI agents with any LLM in a self-hosted workspace. MIT licensed, supports local models and cloud APIs.",
+    "description": "Run private document chat and AI agents with any LLM in a self-hosted workspace. MIT licensed, supports local models and cloud APIs.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(237 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "anythingllm",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/anythingllm"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/anythingllm"
+  },
+  {
+    "slug": "soketi",
+    "name": "Soketi: Open Source Alternative to Pusher, Ably and PubNub",
+    "tagline": "Run a self-hosted Pusher-compatible WebSocket server for pub/sub, private channels, and presence. AGPL-3.0 licensed. Node.js or Docker.",
+    "description": "Run a self-hosted Pusher-compatible WebSocket server for pub/sub, private channels, and presence. AGPL-3.0 licensed. Node.js or Docker.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(261 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "soketi",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/soketi"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/soketi"
+  },
+  {
+    "slug": "bolt-diy",
+    "name": "Bolt.diy Open Source AI App Builder",
+    "tagline": "Run an open source AI app builder that generates and edits full-stack web apps with your own model keys. Bolt.diy is separate from hosted Bolt.new.",
+    "description": "Run an open source AI app builder that generates and edits full-stack web apps with your own model keys. Bolt.diy is separate from hosted Bolt.new.",
+    "category": "Open Source",
+    "icon": "B",
+    "accent": "hsl(108 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "bolt diy",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/bolt-diy"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/bolt-diy"
+  },
+  {
+    "slug": "ferretdb",
+    "name": "FerretDB: Open Source Alternative to MongoDB Atlas",
+    "tagline": "FerretDB is an open source MongoDB alternative built on PostgreSQL that runs the MongoDB wire protocol, letting existing MongoDB applications work without code changes. Apache-2.0 licensed.",
+    "description": "FerretDB is an open source MongoDB alternative built on PostgreSQL that runs the MongoDB wire protocol, letting existing MongoDB applications work without code changes. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "F",
+    "accent": "hsl(276 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "ferretdb",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/ferretdb"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/ferretdb"
+  },
+  {
+    "slug": "supermemory",
+    "name": "Supermemory: Open Source Alternative to Mem0 and Pinecone",
+    "tagline": "Supermemory is an open source memory API for AI applications that stores, indexes, and retrieves user-specific context so LLMs can deliver personalized responses across sessions. Apache-2.0 licensed.",
+    "description": "Supermemory is an open source memory API for AI applications that stores, indexes, and retrieves user-specific context so LLMs can deliver personalized responses across sessions. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(292 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "supermemory",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/supermemory"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/supermemory"
+  },
+  {
+    "slug": "workadventure",
+    "name": "WorkAdventure: Open Source Alternative to Gather and SoWork",
+    "tagline": "Build a 2D virtual office where teams move avatars across custom maps and start spontaneous video calls by proximity. AGPL-3.0 with Commons Clause.",
+    "description": "Build a 2D virtual office where teams move avatars across custom maps and start spontaneous video calls by proximity. AGPL-3.0 with Commons Clause.",
+    "category": "Open Source",
+    "icon": "W",
+    "accent": "hsl(199 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "workadventure",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/workadventure"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/workadventure"
+  },
+  {
+    "slug": "storj",
+    "name": "Storj: Open Source Alternative to Amazon S3",
+    "tagline": "Storj is an open source decentralized cloud storage network offering S3-compatible object storage with end-to-end client-side encryption across a global distributed node network. AGPL-3.0 licensed.",
+    "description": "Storj is an open source decentralized cloud storage network offering S3-compatible object storage with end-to-end client-side encryption across a global distributed node network. AGPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(142 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "storj",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/storj"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/storj"
+  },
+  {
+    "slug": "helicone",
+    "name": "Helicone: Open Source Alternative to Arize AI and LangSmith",
+    "tagline": "Helicone is an open source LLM observability platform that proxies your OpenAI and Anthropic calls to log requests, track costs, detect anomalies, and run prompt experiments in production. Apache 2.0.",
+    "description": "Helicone is an open source LLM observability platform that proxies your OpenAI and Anthropic calls to log requests, track costs, detect anomalies, and run prompt experiments in production. Apache 2.0.",
+    "category": "Open Source",
+    "icon": "H",
+    "accent": "hsl(299 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "helicone",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/helicone"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/helicone"
+  },
+  {
+    "slug": "leantime",
+    "name": "Leantime: Open Source Alternative to Asana and monday.com",
+    "tagline": "Track goals, projects, and timeboxes in a self-hosted project management tool built for neurodivergent teams.",
+    "description": "Track goals, projects, and timeboxes in a self-hosted project management tool built for neurodivergent teams.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(179 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "leantime",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/leantime"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/leantime"
+  },
+  {
+    "slug": "digger",
+    "name": "Digger: Open Source Alternative to HashiCorp Terraform Cloud",
+    "tagline": "Digger is an open source CI/CD orchestrator for Terraform and OpenTofu that runs infrastructure workflows inside GitHub Actions or GitLab CI without a dedicated Terraform Cloud instance. Apache-2.0 licensed.",
+    "description": "Digger is an open source CI/CD orchestrator for Terraform and OpenTofu that runs infrastructure workflows inside GitHub Actions or GitLab CI without a dedicated Terraform Cloud instance. Apache-2.0 licensed.",
+    "category": "Open Source",
+    "icon": "D",
+    "accent": "hsl(350 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "digger",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/digger"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/digger"
+  },
+  {
+    "slug": "kanri",
+    "name": "Kanri: Open Source Alternative to Trello and Asana",
+    "tagline": "Manage personal Kanban boards offline on Windows, macOS, and Linux, with all data in a local file and no account required.",
+    "description": "Manage personal Kanban boards offline on Windows, macOS, and Linux, with all data in a local file and no account required.",
+    "category": "Open Source",
+    "icon": "K",
+    "accent": "hsl(263 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "kanri",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/kanri"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/kanri"
+  },
+  {
+    "slug": "frappe-books",
+    "name": "Frappe Books: Open Source Alternative to QuickBooks Online",
+    "tagline": "Manage invoices, expenses, and double-entry books locally with a free open source accounting app for freelancers and small businesses.",
+    "description": "Manage invoices, expenses, and double-entry books locally with a free open source accounting app for freelancers and small businesses.",
+    "category": "Open Source",
+    "icon": "F",
+    "accent": "hsl(69 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "frappe books",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/frappe-books"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/frappe-books"
+  },
+  {
+    "slug": "immich",
+    "name": "Immich",
+    "tagline": "Private photo and video management.",
+    "description": "High-performance, self-hosted photo and video backup with automatic organization.",
+    "category": "Media",
+    "icon": "I",
+    "accent": "#ed7d31",
+    "dockerImage": "ghcr.io/immich-app/immich-server",
+    "ports": [
+      "2283:2283"
+    ],
+    "volumes": [
+      "immich-data:/data"
+    ],
+    "tags": [
+      "photos",
+      "videos",
+      "gallery",
+      "backup",
+      "google photos"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://github.com/dani-garcia/vaultwarden/releases"
+    },
+    "compose": "services:\n  immich:\n    image: ghcr.io/immich-app/immich-server:release\n    ports:\n      - \"2283:2283\"\n    volumes:\n      - immich-data:/data\n    restart: unless-stopped\nvolumes:\n  immich-data:"
+  },
+  {
+    "slug": "wealthfolio",
+    "name": "Wealthfolio: Open Source Alternative to Sharesight and Quicken",
+    "tagline": "Track stocks, ETFs, and crypto locally with an AGPL-licensed desktop portfolio tracker that keeps holdings off third-party finance dashboards.",
+    "description": "Track stocks, ETFs, and crypto locally with an AGPL-licensed desktop portfolio tracker that keeps holdings off third-party finance dashboards.",
+    "category": "Open Source",
+    "icon": "W",
+    "accent": "hsl(52 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "wealthfolio",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/wealthfolio"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/wealthfolio"
+  },
+  {
+    "slug": "cerbos",
+    "name": "Cerbos: Open Source Alternative to PlainID and Axiomatics",
+    "tagline": "Cerbos is an open-source authorization service that externalizes access control policies from application code into versioned, testable YAML rules. Apache 2.0 licensed, deployable as a sidecar or standalone service.",
+    "description": "Cerbos is an open-source authorization service that externalizes access control policies from application code into versioned, testable YAML rules. Apache 2.0 licensed, deployable as a sidecar or standalone service.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(338 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "cerbos",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/cerbos"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/cerbos"
+  },
+  {
+    "slug": "copilotkit",
+    "name": "CopilotKit: Open Source Alternative to Vercel AI SDK",
+    "tagline": "Build agentic chat, generative UI, and shared-state copilots across web, Slack, Teams, and mobile apps. MIT licensed.",
+    "description": "Build agentic chat, generative UI, and shared-state copilots across web, Slack, Teams, and mobile apps. MIT licensed.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(142 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "copilotkit",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/copilotkit"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/copilotkit"
+  },
+  {
+    "slug": "pearai",
+    "name": "PearAI: Open Source Alternative to Cursor and GitHub Copilot",
+    "tagline": "Build AI coding workflows in a VS Code-based editor that combines PearAI&#x27;s editor fork, Continue-based chat, and optional hosted services.",
+    "description": "Build AI coding workflows in a VS Code-based editor that combines PearAI&#x27;s editor fork, Continue-based chat, and optional hosted services.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(290 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "pearai",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/pearai"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/pearai"
+  },
+  {
+    "slug": "siyuan",
+    "name": "SiYuan: Open Source Alternative to Roam Research and Capacities",
+    "tagline": "SiYuan is a local-first, block-based personal knowledge management system with bidirectional links, full-text search, and end-to-end encrypted cloud sync. AGPL-3.0 licensed.",
+    "description": "SiYuan is a local-first, block-based personal knowledge management system with bidirectional links, full-text search, and end-to-end encrypted cloud sync. AGPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(41 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "siyuan",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/siyuan"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/siyuan"
+  },
+  {
+    "slug": "continue",
+    "name": "Continue: Open Source Alternative to GitHub Copilot and Tabnine",
+    "tagline": "Continue is an open source Copilot alternative for VS Code and JetBrains that connects to any LLM — cloud or local — for inline completions, chat, and codebase-aware edits. Apache 2.0.",
+    "description": "Continue is an open source Copilot alternative for VS Code and JetBrains that connects to any LLM — cloud or local — for inline completions, chat, and codebase-aware edits. Apache 2.0.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(329 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "continue",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/continue"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/continue"
+  },
+  {
+    "slug": "yaak",
+    "name": "Yaak: Open Source Alternative to Postman, Insomnia and Apidog",
+    "tagline": "Run local-first API tests for HTTP, GraphQL, gRPC, SSE, and WebSockets with an MIT-licensed desktop client.",
+    "description": "Run local-first API tests for HTTP, GraphQL, gRPC, SSE, and WebSockets with an MIT-licensed desktop client.",
+    "category": "Open Source",
+    "icon": "Y",
+    "accent": "hsl(242 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "yaak",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/yaak"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/yaak"
+  },
+  {
+    "slug": "kutt",
+    "name": "Kutt: Open Source Alternative to Bitly, Rebrandly and TinyURL",
+    "tagline": "Kutt is a self-hosted, open-source URL shortener with custom domains, click analytics, password protection, and link expiration. MIT licensed.",
+    "description": "Kutt is a self-hosted, open-source URL shortener with custom domains, click analytics, password protection, and link expiration. MIT licensed.",
+    "category": "Open Source",
+    "icon": "K",
+    "accent": "hsl(66 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "kutt",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/kutt"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/kutt"
+  },
+  {
+    "slug": "swetrix",
+    "name": "Swetrix: Open Source Alternative to Google Analytics",
+    "tagline": "Swetrix is a cookieless, open-source web analytics platform built for GDPR compliance, with real-time dashboards, custom events, and self-hosting via Docker. AGPL-3.0 licensed.",
+    "description": "Swetrix is a cookieless, open-source web analytics platform built for GDPR compliance, with real-time dashboards, custom events, and self-hosting via Docker. AGPL-3.0 licensed.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(210 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "swetrix",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/swetrix"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/swetrix"
+  },
+  {
+    "slug": "prisme-analytics",
+    "name": "Prisme Analytics: Open Source Alternative to Google Analytics",
+    "tagline": "It is a privacy-friendly, open-source web analytics platform offering customizable dashboards and GDPR compliance.",
+    "description": "It is a privacy-friendly, open-source web analytics platform offering customizable dashboards and GDPR compliance.",
+    "category": "Open Source",
+    "icon": "P",
+    "accent": "hsl(269 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "prisme analytics",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/prisme-analytics"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/prisme-analytics"
+  },
+  {
+    "slug": "onlook",
+    "name": "Onlook: Open Source Alternative to Figma, Framer and Builder.io",
+    "tagline": "Edit React apps visually with AI and ship changes directly to source code. Apache 2.0-licensed open source alternative to Figma for code-based design.",
+    "description": "Edit React apps visually with AI and ship changes directly to source code. Apache 2.0-licensed open source alternative to Figma for code-based design.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(258 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "onlook",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/onlook"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/onlook"
+  },
+  {
+    "slug": "webstudio",
+    "name": "Webstudio: Open Source Alternative to Webflow and Wix",
+    "tagline": "Build custom websites with a visual CSS canvas, dynamic content, and self-hosted deployment that replaces Webflow or Framer.",
+    "description": "Build custom websites with a visual CSS canvas, dynamic content, and self-hosted deployment that replaces Webflow or Framer.",
+    "category": "Open Source",
+    "icon": "W",
+    "accent": "hsl(22 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "webstudio",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/webstudio"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/webstudio"
+  },
+  {
+    "slug": "drupal",
+    "name": "Drupal: Open Source Alternative to Adobe Experience Manager",
+    "tagline": "Build complex, self-hosted websites and portals with Drupal, an open source CMS for granular permissions, structured content, and long-term control.",
+    "description": "Build complex, self-hosted websites and portals with Drupal, an open source CMS for granular permissions, structured content, and long-term control.",
+    "category": "Open Source",
+    "icon": "D",
+    "accent": "hsl(268 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "drupal",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/drupal"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/drupal"
+  },
+  {
+    "slug": "craft-cms",
+    "name": "Craft CMS: Open Source Alternative to Contentful and Sanity",
+    "tagline": "Build custom websites and headless content platforms with a self-hosted CMS that gives developers flexible content modeling, Twig templates, and GraphQL APIs.",
+    "description": "Build custom websites and headless content platforms with a self-hosted CMS that gives developers flexible content modeling, Twig templates, and GraphQL APIs.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(76 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "craft cms",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/craft-cms"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/craft-cms"
+  },
+  {
+    "slug": "silex",
+    "name": "Silex: Open Source Alternative to Webflow, Framer and Wix Studio",
+    "tagline": "Silex is a free and open-source website builder for professional web designers and no-code developers, offering visual creation and flexible CMS integration.",
+    "description": "Silex is a free and open-source website builder for professional web designers and no-code developers, offering visual creation and flexible CMS integration.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(9 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "silex",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/silex"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/silex"
+  },
+  {
+    "slug": "khoj",
+    "name": "Khoj: Open Source Alternative to Microsoft Copilot",
+    "tagline": "Khoj is an open source personal AI assistant that searches your notes, documents, and the web for research-grade answers. Self-hosted, AGPL-3.0 licensed, with no data sent to external servers.",
+    "description": "Khoj is an open source personal AI assistant that searches your notes, documents, and the web for research-grade answers. Self-hosted, AGPL-3.0 licensed, with no data sent to external servers.",
+    "category": "Open Source",
+    "icon": "K",
+    "accent": "hsl(8 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "khoj",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/khoj"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/khoj"
+  },
+  {
+    "slug": "letta",
+    "name": "Letta: Open Source Alternative to Mem0 and Zep",
+    "tagline": "Build stateful AI agents with persistent memory that learn and evolve over time, self-hosted or via Letta Cloud, under Apache-2.0.",
+    "description": "Build stateful AI agents with persistent memory that learn and evolve over time, self-hosted or via Letta Cloud, under Apache-2.0.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(88 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "letta",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/letta"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/letta"
+  },
+  {
+    "slug": "fullmoon",
+    "name": "Fullmoon: Open Source Alternative to Private LLM and Lekh AI Pro",
+    "tagline": "Run private and local large language model chats on Apple devices, fully offline and optimized for Apple silicon.",
+    "description": "Run private and local large language model chats on Apple devices, fully offline and optimized for Apple silicon.",
+    "category": "Open Source",
+    "icon": "F",
+    "accent": "hsl(288 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "fullmoon",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/fullmoon"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/fullmoon"
+  },
+  {
+    "slug": "codeedit",
+    "name": "CodeEdit: Open Source Alternative to Nova and Sublime Text",
+    "tagline": "Edit code on macOS with a native Swift editor that offers LSP completions, Git integration, and MIT-licensed source without Electron overhead.",
+    "description": "Edit code on macOS with a native Swift editor that offers LSP completions, Git integration, and MIT-licensed source without Electron overhead.",
+    "category": "Open Source",
+    "icon": "C",
+    "accent": "hsl(305 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "codeedit",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/codeedit"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/codeedit"
+  },
+  {
+    "slug": "open-webui",
+    "name": "Open WebUI: Open Source Alternative to TypingMind",
+    "tagline": "Run a self-hosted AI chat workspace with Ollama, RAG, multi-model support, and team controls through a ChatGPT-like web UI.",
+    "description": "Run a self-hosted AI chat workspace with Ollama, RAG, multi-model support, and team controls through a ChatGPT-like web UI.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(323 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "open webui",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/open-webui"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/open-webui"
+  },
+  {
+    "slug": "leon",
+    "name": "Leon: Open Source Alternative to Microsoft Copilot",
+    "tagline": "Build a self-hosted open source personal assistant with voice, text, and automation skills you can run on your own infrastructure.",
+    "description": "Build a self-hosted open source personal assistant with voice, text, and automation skills you can run on your own infrastructure.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(280 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "leon",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/leon"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/leon"
+  },
+  {
+    "slug": "sharex",
+    "name": "ShareX: Open Source Alternative to Snagit and CloudApp",
+    "tagline": "Create screenshots and screen recordings on Windows with ShareX, an open source tool for OCR, annotation, and automated uploads to 80+ destinations.",
+    "description": "Create screenshots and screen recordings on Windows with ShareX, an open source tool for OCR, annotation, and automated uploads to 80+ destinations.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(55 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "sharex",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/sharex"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/sharex"
+  },
+  {
+    "slug": "kap",
+    "name": "Kap: Open Source Alternative to CleanShot X, Loom and Camtasia",
+    "tagline": "Create macOS screen recordings and export GIF, MP4, WebM, or APNG with an MIT-licensed app for demos, bug reports, and quick product clips.",
+    "description": "Create macOS screen recordings and export GIF, MP4, WebM, or APNG with an MIT-licensed app for demos, bug reports, and quick product clips.",
+    "category": "Open Source",
+    "icon": "K",
+    "accent": "hsl(106 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "kap",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/kap"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/kap"
+  },
+  {
+    "slug": "erpnext",
+    "name": "ERPNext: Open Source Alternative to Oracle NetSuite",
+    "tagline": "Manage your whole business in one app: accounting, inventory, manufacturing, sales, and payroll. GPL-3.0 licensed and free to self-host.",
+    "description": "Manage your whole business in one app: accounting, inventory, manufacturing, sales, and payroll. GPL-3.0 licensed and free to self-host.",
+    "category": "Open Source",
+    "icon": "E",
+    "accent": "hsl(298 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "erpnext",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/erpnext"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/erpnext"
+  },
+  {
+    "slug": "mautic",
+    "name": "Mautic: Open Source Alternative to HubSpot Marketing Hub",
+    "tagline": "Automate email campaigns, lead scoring, and customer journeys with a self-hosted marketing platform that keeps contact data and workflows under your control.",
+    "description": "Automate email campaigns, lead scoring, and customer journeys with a self-hosted marketing platform that keeps contact data and workflows under your control.",
+    "category": "Open Source",
+    "icon": "M",
+    "accent": "hsl(123 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "mautic",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/mautic"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/mautic"
+  },
+  {
+    "slug": "authentik",
+    "name": "authentik: Open Source Alternative to Okta and Auth0",
+    "tagline": "Manage user logins and access control for all your apps from one self-hosted server. The MIT-licensed core replaces paid tools like Okta and Auth0.",
+    "description": "Manage user logins and access control for all your apps from one self-hosted server. The MIT-licensed core replaces paid tools like Okta and Auth0.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(317 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "authentik",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/authentik"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/authentik"
+  },
+  {
+    "slug": "zitadel",
+    "name": "ZITADEL: Open Source Alternative to Auth0",
+    "tagline": "Secure customer identity with open source SSO, RBAC, and multi-tenant auth infrastructure. Best for teams replacing Auth0 or Okta.",
+    "description": "Secure customer identity with open source SSO, RBAC, and multi-tenant auth infrastructure. Best for teams replacing Auth0 or Okta.",
+    "category": "Open Source",
+    "icon": "Z",
+    "accent": "hsl(57 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "zitadel",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/zitadel"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/zitadel"
+  },
+  {
+    "slug": "logto",
+    "name": "Logto: Open Source Alternative to Auth0, Okta and WorkOS",
+    "tagline": "An open-source auth infrastructure designed for developers, offering features like multi-tenancy, enterprise SSO, and RBAC for SaaS and AI apps.",
+    "description": "An open-source auth infrastructure designed for developers, offering features like multi-tenancy, enterprise SSO, and RBAC for SaaS and AI apps.",
+    "category": "Open Source",
+    "icon": "L",
+    "accent": "hsl(39 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "logto",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/logto"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/logto"
+  },
+  {
+    "slug": "affine",
+    "name": "AFFiNE: Open Source Alternative to Coda and ClickUp",
+    "tagline": "An open-source, local-first knowledge base that merges docs, whiteboards, and databases with AI, enabling versatile content creation.",
+    "description": "An open-source, local-first knowledge base that merges docs, whiteboards, and databases with AI, enabling versatile content creation.",
+    "category": "Open Source",
+    "icon": "A",
+    "accent": "hsl(329 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "affine",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/affine"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/affine"
+  },
+  {
+    "slug": "medusa",
+    "name": "Medusa: Open Source Alternative to Shopify and commercetools",
+    "tagline": "Build a headless commerce store with full control over your backend, no transaction fees, and no locked-in frontend.",
+    "description": "Build a headless commerce store with full control over your backend, no transaction fees, and no locked-in frontend.",
+    "category": "Open Source",
+    "icon": "M",
+    "accent": "hsl(97 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "medusa",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/medusa"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/medusa"
+  },
+  {
+    "slug": "dub",
+    "name": "Dub: Open Source Alternative to Bitly, Rebrandly and ClickMagick",
+    "tagline": "Create short links, track conversions from click to sale, and run affiliate programs from one self-hosted platform.",
+    "description": "Create short links, track conversions from click to sale, and run affiliate programs from one self-hosted platform.",
+    "category": "Open Source",
+    "icon": "D",
+    "accent": "hsl(105 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "dub",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/dub"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/dub"
+  },
+  {
+    "slug": "openproject",
+    "name": "OpenProject: Open Source Alternative to Asana and monday.com",
+    "tagline": "Manage projects with Gantt charts, Scrum, Kanban, time tracking, and self-hosted collaboration for teams leaving Jira or Asana.",
+    "description": "Manage projects with Gantt charts, Scrum, Kanban, time tracking, and self-hosted collaboration for teams leaving Jira or Asana.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(23 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "openproject",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/openproject"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/openproject"
+  },
+  {
+    "slug": "wekan",
+    "name": "WeKan: Open Source Alternative to Trello and Linear",
+    "tagline": "Run private Kanban boards with Trello import, access controls, and self-hosted task workflows for teams moving off Trello or Linear.",
+    "description": "Run private Kanban boards with Trello import, access controls, and self-hosted task workflows for teams moving off Trello or Linear.",
+    "category": "Open Source",
+    "icon": "W",
+    "accent": "hsl(114 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "wekan",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/wekan"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/wekan"
+  },
+  {
+    "slug": "wordpress",
+    "name": "WordPress: Open Source Alternative to Wix and Squarespace",
+    "tagline": "WordPress is the self-hosted open source CMS powering over 40% of the web, with a block editor, thousands of themes, and 60,000+ plugins for any site type.",
+    "description": "WordPress is the self-hosted open source CMS powering over 40% of the web, with a block editor, thousands of themes, and 60,000+ plugins for any site type.",
+    "category": "Open Source",
+    "icon": "W",
+    "accent": "hsl(305 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "wordpress",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/wordpress"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/wordpress"
+  },
+  {
+    "slug": "suitecrm",
+    "name": "SuiteCRM: Open Source Alternative to Salesforce Sales Cloud",
+    "tagline": "Manage customer pipelines, leads, quotes, and service cases with this AGPL-3.0 licensed CRM that self-hosts on a standard LAMP stack.",
+    "description": "Manage customer pipelines, leads, quotes, and service cases with this AGPL-3.0 licensed CRM that self-hosts on a standard LAMP stack.",
+    "category": "Open Source",
+    "icon": "S",
+    "accent": "hsl(66 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "suitecrm",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/suitecrm"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/suitecrm"
+  },
+  {
+    "slug": "owncloud",
+    "name": "ownCloud: Open Source Alternative to Dropbox and Nextcloud",
+    "tagline": "ownCloud is a secure file sharing and content collaboration platform, offering on-premises and SaaS solutions for data sovereignty and productivity.",
+    "description": "ownCloud is a secure file sharing and content collaboration platform, offering on-premises and SaaS solutions for data sovereignty and productivity.",
+    "category": "Open Source",
+    "icon": "O",
+    "accent": "hsl(319 55% 48%)",
+    "ports": [],
+    "volumes": [],
+    "tags": [
+      "owncloud",
+      "open source",
+      "self-hosted"
+    ],
+    "install": {
+      "mode": "guide",
+      "runtime": "Official setup guide",
+      "url": "https://www.opensourcealternatives.to/item/owncloud"
+    },
+    "sourceUrl": "https://www.opensourcealternatives.to/item/owncloud"
+  }
+]
